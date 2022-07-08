@@ -1,6 +1,6 @@
-## [Home](https://github.com/eesd-epfl/Statique_I/wiki/Home)
+# [Home](https://github.com/eesd-epfl/Statique_I/wiki/Home)
 
-## Solutions to the exercices
+# Solutions to the exercices
 
 ### Structural Mechanics
 
