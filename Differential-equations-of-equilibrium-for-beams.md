@@ -1,7 +1,6 @@
 First, we draw an infinitesimal element of a beam of length <img src="https://latex.codecogs.com/svg.latex?dx" /> with the load <img src="https://latex.codecogs.com/svg.latex?q(x)" /> and the internal forces.
 
-![Statique_booklet(10)](https://user-images.githubusercontent.com/92794615/178008363-667af51d-2275-41d1-b4a2-0cf6f1d2f0c5.jpg)
-
+![A_Differential equations…_Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/178019148-bdf27d77-4612-494c-9222-19819e157a34.jpg)
 
 
 Using the equilibrium equation <img src="https://latex.codecogs.com/svg.latex?\sum F_y = 0" />, we obtain:
