@@ -1,8 +1,12 @@
 # Solutions to the exercices
 
+# Solutions to the exercices
+
 ### Structural Mechanics
 
 * [Differential equations of equilibrium for beams](https://github.com/eesd-epfl/Statique_I/wiki/Differential-equations-of-equilibrium-for-beams)
+
+* [Internal force diagrams for beams and cantilevers](https://github.com/eesd-epfl/Statique_I/wiki/Internal-force-diagrams-for-beams-and-cantilevers)
 
 ### Statique II
 
