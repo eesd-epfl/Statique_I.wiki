@@ -4,40 +4,41 @@ For a cantilever beam, we know the following:
 * at the free end, the moment is 0
 * if the load is uniformly distributed, the moment diagram follows a second order parabola
 * instinctively, we know that the beam will bend downwards so the diagram should be drawn upwards of the beam
-* if we replace the distributed load by an equivalent concentrated load $q\cdot L$, we can calculate the maximum moment: $M_{max} = q \cdot L \cdot \frac{L}{2} = 25 \; kNm$
+* if we replace the distributed load by an equivalent concentrated load $q\cdot L$, we can calculate the maximum moment: <img src="https://latex.codecogs.com/svg.latex?M_{max} = q \cdot L \cdot \frac{L}{2} = 25 \; kNm"/>
 * if the load is uniformly distributed, the shear diagram will be linear
-* knowing that $\frac{dM}{dx} = -V(x)$, it implies that if the moment diagram has a negative slope, the shear force is negative
-* the maximum value of the shear diagram is $V_{max} = q \cdot L = 10 \; kN$
+* knowing that <img src="https://latex.codecogs.com/svg.latex?\frac{dM}{dx} = -V(x)"/>, it implies that if the moment diagram has a negative slope, the shear force is negative
+* the maximum value of the shear diagram is <img src="https://latex.codecogs.com/svg.latex?V_{max} = q \cdot L = 10 \; kN"/>
+
 ![B_Internal force…_Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/178019296-504e082f-55b8-4db6-8880-d5e289cf2299.jpg)
 
 
 ## Question 2
 
 First, we compute the reaction forces:
-* the equivalent concentrated force is $\frac{q \cdot L}{2} = 5 \; kN$
-* it is located at a distance $\frac{1}{3} \cdot L = 1.7 \; m$ from the left support
+* the equivalent concentrated force is <img src="https://latex.codecogs.com/svg.latex?\frac{q \cdot L}{2} = 5 \; kN"/>
+* it is located at a distance <img src="https://latex.codecogs.com/svg.latex?\frac{1}{3} \cdot L = 1.7 \; m"/> from the left support
 * using equilibrium, we find the following reactions:
 ![B_Internal force…_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/178019308-b7d0fb58-775b-48c4-9874-6480bf2c9c42.jpg)
 
 
 When a beam is subjected to distributed loads, it is good practice to first draw the shear diagram as it tells us where the maximum moment will be.
 * as the distributed load is triangular, the shear diagram is a second order parabola
-* as $\frac{dV}{dx}= -q $, the slope of the shear diagram is maximum at the left support and $0$ at the right support.
+* as <img src="https://latex.codecogs.com/svg.latex?\frac{dV}{dx}= -q"/>, the slope of the shear diagram is maximum at the left support and 0 at the right support.
 * we need to solve the following equation to determine where the shear force is 0:
     
 ![B_Internal force…_Solutions_Fig 3](https://user-images.githubusercontent.com/92794615/178019320-4f84de2c-e3a3-4457-8a94-2f25c3c0facd.jpg)
 
-    \[R_{left} - \frac{q+(q-0.4 \cdot x)}{2} \cdot x=0\]
+<img src="https://latex.codecogs.com/svg.latex?R_{left} - \frac{q+(q-0.4 \cdot x)}{2} \cdot x=0"/>
     
-    we obtain $x=2.1 \; m$
+we obtain <img src="https://latex.codecogs.com/svg.latex?x=2.1 \; m"/>
 
 Then, we can draw the bending moment diagram.
 
 * it will follow a third order parabola
 * the moment is 0 at extremities
-* the maximum is obtained when $V=0$, which is at $x=2.1 \; m$
+* the maximum is obtained when <img src="https://latex.codecogs.com/svg.latex?V=0"/>, which is at <img src="https://latex.codecogs.com/svg.latex?x=2.1 \; m"/>
 * we can calculate: 
-    \[M_{max} = R_{left} \cdot 2.1 - \frac{(q-0.4 \cdot 2.1) \cdot 2.1^2}{2} - \frac{0.4 \cdot 2.1^2}{2} \cdot \frac{2\cdot 2.1}{3} = 3.1 \; kNm \]
+    <img src="https://latex.codecogs.com/svg.latex?M_{max} = R_{left} \cdot 2.1 - \frac{(q-0.4 \cdot 2.1) \cdot 2.1^2}{2} - \frac{0.4 \cdot 2.1^2}{2} \cdot \frac{2\cdot 2.1}{3} = 3.1 \; kNm"/>
 
 ![B_Internal force…_Solutions_Fig 4](https://user-images.githubusercontent.com/92794615/178019334-434fb009-d14e-4874-a2e5-473f0559030c.jpg)
 
@@ -65,7 +66,7 @@ Then we can treat the case where the beam is only subjected to the distributed l
 
 Finally, we can sum up the diagrams.
 
-* to find where the maximum of the moment diagram will be, we have to find where the shear force is $0$. Using the shear diagram, we easily find it is $1.8 \; m$ away from the right support.
+* to find where the maximum of the moment diagram will be, we have to find where the shear force is 0. Using the shear diagram, we easily find it is <img src="https://latex.codecogs.com/svg.latex?1.8 \; m"/> away from the right support.
 
 ![B_Internal force…_Solutions_Fig 9](https://user-images.githubusercontent.com/92794615/178019453-b942ef13-51d8-486f-9192-f43588ad5f3a.jpg)
     
@@ -73,7 +74,7 @@ Finally, we can sum up the diagrams.
 
 First, we use a simple equilibrium of moment to calculate the reaction forces.
 
-One way of looking at it is simply to see that the moment created by $F$ is $M = F \cdot 1 = 1 \;kNm$ and it has to be balanced by two vertical forces at the supports which are $5 \; m$ apart. These forces are of opposite direction and have a value $R = \frac{M}{5} = 2 \; kN$. Their direction at each support is found instinctively by feeling how the system wants to move. In this case, the right support wants to go downwards and the left one upwards. The horizontal forces can only be supported by the left support as the other one is sliding.
+One way of looking at it is simply to see that the moment created by <img src="https://latex.codecogs.com/svg.latex?F"/> is <img src="https://latex.codecogs.com/svg.latex?M = F \cdot 1 = 1 \;kNm"/> and it has to be balanced by two vertical forces at the supports which are <img src="https://latex.codecogs.com/svg.latex?5 \; m"/> apart. These forces are of opposite direction and have a value <img src="https://latex.codecogs.com/svg.latex?R = \frac{M}{5} = 2 \; kN"/>. Their direction at each support is found instinctively by feeling how the system wants to move. In this case, the right support wants to go downwards and the left one upwards. The horizontal forces can only be supported by the left support as the other one is sliding.
 
 ![B_Internal force…_Solutions_Fig 10](https://user-images.githubusercontent.com/92794615/178019488-24009d91-02b5-455e-a6b2-d6a1cb3e79b0.jpg)
 
