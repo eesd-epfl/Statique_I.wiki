@@ -1,4 +1,4 @@
-# [Home](https://github.com/eesd-epfl/Statique_I/wiki/Home)
+##  [Home](https://github.com/eesd-epfl/Statique_I/wiki/Home)
 
 ### Mechanics
 
