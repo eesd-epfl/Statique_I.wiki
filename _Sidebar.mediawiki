@@ -1,3 +1,0 @@
-/wiki
-  /setup
-    Differential equations of equilibrium for beams.md
