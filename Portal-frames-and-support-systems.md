@@ -1,12 +1,10 @@
-## Question 1
-
 <img src="https://latex.codecogs.com/svg.latex? xxx "/>
 
-\subsection*{1} 
+## Question 1
 
 We name the reaction forces for the left support $R_{l,x}$, $R_{l,y}$ and $M_{l}$ and for the right support $R_{r,x}$ and $R_{r,y}$. The connection forces at the hinge for frame 3 are $R_{h,x}$ and $R_{h,y}$. In the calculations, we assume that all the forces are in the positive direction of the $x$ and $y$ axis. However, they are drawn in their actual direction in the figures.
 
-\subsubsection*{Frame 1}
+### Frame 1
 
 First, we calculate the moment $M_{l}$ using equilibrium of moments around the fixed end.
 \[M_{l} - F \cdot \frac{L}{2} - F \cdot \frac{L}{2} = 0\]
@@ -20,7 +18,7 @@ Then, using equilibrium of forces along both axes, we can calculate the other re
     \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/C_Portal frames…_Solutions_Fig.1.jpg}}
 \end{figure}
 
-\subsubsection*{Frame 2}
+### Frame 2
 
 Using equilibrium of moments around the left support, we can first calculate the reaction at the right support.
 \[R_{r,y} \cdot L - F \cdot \frac{L}{2} - F \cdot \frac{L}{2} = 0\]
@@ -37,7 +35,7 @@ Finally, using equilibrium of horizontal forces:
     \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/C_Portal frames…_Solutions_Fig.2.jpg}}
 \end{figure}
 
-\subsubsection*{Frame 3}
+### Frame 3
 
 In this case, we need to explicitly solve a system of equations. The first step is to dislocate the structure at the hinge so that the connection forces appear. We obtain 2 systems: $\Omega_1$ and $\Omega_2$.
 
@@ -70,7 +68,7 @@ Finally, the reactions at the right support are:
     \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/C_Portal frames…_Solutions_Fig.4.jpg}}
 \end{figure}
 
-\subsection*{2}
+## Question 2
 
 As there are only concentrated forces acting on the frame, the moment diagram is linear. We also know that at the supports, the moment is 0 and that the maximums and minimums will be either at the angles of the frame or at the position of concentrated loads. 
 
@@ -80,7 +78,7 @@ The maximum and minimum values are simply calculated by cutting the frame at the
     \centerline{\includegraphics[width=0.7\paperwidth]{Figures_Solutions/C_Portal frames…_Solutions_Fig.5.jpg}}
 \end{figure}
 
-\subsection*{3}
+## Question 3
 
 The curvature of the deformed shape is derived from the moment diagram. When the moment is 0, the frame keeps its original shape. The right angles at the corners of the frame are preserved.
 
@@ -88,7 +86,7 @@ The curvature of the deformed shape is derived from the moment diagram. When the
     \centerline{\includegraphics[width=0.6\paperwidth]{Figures_Solutions/C_Portal frames…_Solutions_Fig.6.jpg}}
 \end{figure}
 
-\subsection*{4}
+## Question 4
 
 Observing the moment diagram and the displaced shape, we instantly see that the third frame is more efficient as the internal forces are lower than for the 2 remaining frames. 
 
