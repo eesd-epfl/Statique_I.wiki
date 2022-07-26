@@ -7,11 +7,15 @@ We name the reaction forces for the left support <img src="https://latex.codecog
 ### Frame 1
 
 First, we calculate the moment <img src="https://latex.codecogs.com/svg.latex? M_{l} "/> using equilibrium of moments around the fixed end.
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? M_{l} - F \cdot \frac{L}{2} - F \cdot \frac{L}{2} = 0 "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? M_{l} = - F \cdot L "/>
 
 Then, using equilibrium of forces along both axes, we can calculate the other reactions.
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{l,x} = -F "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{l,y} = F "/>
 
 ![D_1](https://user-images.githubusercontent.com/92794615/180957788-ecc1dea0-e85b-428b-a505-9e8a1421e19b.jpg)
@@ -19,14 +23,19 @@ Then, using equilibrium of forces along both axes, we can calculate the other re
 ### Frame 2
 
 Using equilibrium of moments around the left support, we can first calculate the reaction at the right support.
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{r,y} \cdot L - F \cdot \frac{L}{2} - F \cdot \frac{L}{2} = 0 "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{r,y} = F "/>
 
 Then, using equilibrium of vertical forces, we obtain:
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{l,y} + R_{r,y} - F = 0 "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{l,y} = 0 "/>
 
 Finally, using equilibrium of horizontal forces:
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{l_x} = - F "/>
 
 ![D_2](https://user-images.githubusercontent.com/92794615/180957829-2b8878fd-0173-4d45-b0ad-4489abaef0d0.jpg)
@@ -38,24 +47,35 @@ In this case, we need to explicitly solve a system of equations. The first step 
 ![D_3](https://user-images.githubusercontent.com/92794615/180957874-d137f995-441f-4120-addc-9a83b75751a3.jpg)
 
 First, we express <img src="https://latex.codecogs.com/svg.latex? R_{h,x} "/> in function of <img src="https://latex.codecogs.com/svg.latex? R_{h,y} "/> using equilibrium of moments at the right support on system <img src="https://latex.codecogs.com/svg.latex? \Omega_2 "/>.
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{h,x} \cdot \frac{L}{2} + R_{h,y} \cdot \frac{L}{2} "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{h,x} = - \frac{R_{h,y}}{2} "/>
 
 Then using equilibrium of forces along both axes on system <img src="https://latex.codecogs.com/svg.latex? \Omega_2 "/>, we also express the reaction forces at the right support in function of <img src="https://latex.codecogs.com/svg.latex? R_{h,y} "/>.
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{r,x} = R{h,x} = - \frac{R_{h,y}}{2} "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{r,y} = R_{h,y} "/>
 
 Then, using equilibrium of moments around the left support, we can calculate the value of <img src="https://latex.codecogs.com/svg.latex? R_{h,y} "/> and deduce <img src="https://latex.codecogs.com/svg.latex? R_{h,x} "/>.
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? -F\cdot \frac{L}{2} - F \cdot \frac{L}{2} - R_{h,x} \cdot L + R_{h,y} \cdot \frac{L}{2} = 0 "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{h,y} = F "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{h,x} = -\frac{F}{2} "/>
 
 Then, using equilibrium of forces along both axes on system <img src="https://latex.codecogs.com/svg.latex? \Omega_1 "/>, we calculate the reaction forces at the left support.
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{l,x} = - F - R_{h,x} = -\frac{F}{2} "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{l,y} = F - R{h,y} = 0 "/>
 
 Finally, the reactions at the right support are:
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{r,x} = -\frac{F}{2} "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R_{r,y} = F "/>
 
 ![D_4](https://user-images.githubusercontent.com/92794615/180957931-e16f9743-bf6f-4e74-aa55-1de7ec84a28a.jpg)
