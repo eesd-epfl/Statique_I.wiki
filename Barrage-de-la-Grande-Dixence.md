@@ -12,10 +12,14 @@ These loads can be reduced to equivalent concentrated loads that can be used to 
 
 ## Question 2
 
-The volume of concrete for a <img src="https://latex.codecogs.com/svg.latex? 1 \; m " /> deep slice of dam is <img src="https://latex.codecogs.com/svg.latex? v_c = \frac{b \cdot h}{2} " />
-
-Then, the weight of the dam is <img src="https://latex.codecogs.com/svg.latex? v_c \cdot \gamma_c \cdot g = \frac{b \cdot h}{2} \cdot 2500 \cdot 10 = 12.5 \cdot b \cdot h \; kN/m " />
-
+The volume of concrete for a <img src="https://latex.codecogs.com/svg.latex? 1 \; m " /> deep slice of dam is 
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? v_c = \frac{b \cdot h}{2} " />
+<br/><br/>
+Then, the weight of the dam is 
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? v_c \cdot \gamma_c \cdot g = \frac{b \cdot h}{2} \cdot 2500 \cdot 10 = 12.5 \cdot b \cdot h \; kN/m " />
+<br/><br/>
 The centre of mass of the dam is that of a triangle, that is <img src="https://latex.codecogs.com/svg.latex? \frac{2}{3} \cdot b " /> away from B.
 
 ## Question 3
