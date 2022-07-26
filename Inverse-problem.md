@@ -1,8 +1,6 @@
-## Question 1
-
 <img src="https://latex.codecogs.com/svg.latex? xxx "/>
 
-\subsection*{1} 
+## Question 1
 
 As $\frac{dM}{dx} = - V(x)$, we can compute the shear diagram by calculating the slope of the moment diagram on each continuous section. As a rule, if the moment diagram slopes downwards, $V$ is negative and if it slopes upwards, $V$ is positive.
 
@@ -28,7 +26,7 @@ We obtain the values at the extremities:
     \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/D_Inverse problem…_Solutions_Fig.1}}
 \end{figure}
 
-\subsection*{2} 
+## Question 2
 
 A concentrated load applied on a beam causes a leap in the shear diagram with amplitude equal to the value of the force. To determine the direction of the concentrated load, the easiest way is to draw a small section of the beam and to draw the shear forces on either side. Using equilibrium of vertical forces, we instantly know the direction of the external load. An example of this procedure is given for the reaction at the second support.
 
@@ -42,7 +40,7 @@ When the shear diagram is linear, its slope is the value of the distributed load
     \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/D_Inverse problem…_Solutions_Fig.3}}
 \end{figure}
 
-\subsection*{3} 
+## Question 3
 
 \begin{figure}[H]
     \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/D_Inverse problem…_Solutions_Fig.4}}
