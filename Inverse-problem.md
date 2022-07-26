@@ -47,9 +47,9 @@ When the shear diagram is linear, its slope is the value of the distributed load
 \end{figure}
 
 
-\subsection*{4}
+## Question 4
 
-\subsubsection*{Moment at point A}
+### Bending moment at point A
 
 We begin by placing a hinge at point A and externalising the moment, obtaining the mechanism sketched below. The virtual rotation $\delta\theta$ at the first support is used to express the rotation of the hinge at point A and the displacement of the external forces.
 
@@ -65,7 +65,7 @@ As $\delta W_{int} + \delta W_{ext} = 0$, we obtain:
 
 \[M_A = \frac{1}{2} \cdot \left(  \frac{q\cdot L}{2} \cdot \frac{L}{2} - \frac{q\cdot L}{2} \cdot \frac{L}{4}\right) = \frac{q\cdot L^2}{16}\]
 
-\subsubsection*{Moment at point B}
+### Bending moment at point B
 
 We place a hinge at point B and externalise the moment $M_B$, obtaining the mechanism sketched below. The virtual rotation $\delta\theta$ at the fourth support is used to express the rotation of the hinge at point B and the displacement of the external forces. The distributed load is reduced to 2 concentrated loads on either side of the hinge.
 
