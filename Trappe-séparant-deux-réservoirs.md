@@ -1,7 +1,3 @@
-
-
-<img src="https://latex.codecogs.com/svg.latex? xxx "/>
-
 ## Question 1
 
 First, the lateral distributed load exerted by the liquids should be computed. These loads are triangular with slope <img src="https://latex.codecogs.com/svg.latex? \gamma_. \cdot g "/>. We perform the calculation on an assumed 1 m long representative segment. The maximum values (at the bottom of the tank) are:
