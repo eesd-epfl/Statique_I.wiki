@@ -6,9 +6,7 @@ Additionally, we admit that there is also an upward thrust created by water that
 
 We assume performing the calculation on 1 m long representative segment of the dam.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Questions/H_Barrage de…_Questions_Fig.1.pdf}}
-\end{figure}
+![H_1](https://user-images.githubusercontent.com/92794615/180958990-870fe2f3-8459-4008-ac98-dc47814aa4a7.jpg)
 
 These loads can be reduced to equivalent concentrated loads that can be used to calculate the moment around B as depicted below.
 
@@ -24,9 +22,7 @@ The centre of mass of the dam is that of a triangle, that is $\frac{2}{3} \cdot 
 
 Once all the external loads are simplified into concentrated loads and drawn on the cross section of the dam, we can simply calculate the moment around $B$.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Questions/H_Barrage de…_Questions_Fig.2.pdf}}
-\end{figure}
+![H_2](https://user-images.githubusercontent.com/92794615/180959025-38b30f25-bbda-482d-98a4-2f822b1594cf.jpg)
 
 \[M_B = - 5 \cdot h^2 \cdot \frac{h}{3} - 5\cdot h \cdot b \cdot \frac{2\cdot b}{3} + 12.5 \cdot h \cdot b \cdot \frac{2\cdot b}{3}\]
 
