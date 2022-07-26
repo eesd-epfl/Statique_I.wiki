@@ -74,7 +74,9 @@ We place a hinge at point B and externalise the moment <img src="https://latex.c
 <br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? \delta W_{int} = - M_B \cdot \left( \delta\theta + \frac{\delta\theta \cdot 3}{5} \right) = -M_B \cdot \frac{8\cdot \delta\theta}{5} "/>
 <br/><br/>
-<img src="https://latex.codecogs.com/svg.latex? \delta W_{ext} = -\frac{q\cdot L}{2} \cdot \frac{\delta\theta \cdot 3}{5} \cdot \frac{L}{4} + \frac{5 \cdot q \cdot L}{8} \cdot \frac{\delta\theta \cdot 3}{5} \cdot \frac{5\cdot L}{16} + \cdot \frac{3 \cdot q \cdot L}{8} \cdot \delta\theta \cdot \frac{3 \cdot q \cdot L}{8} = \delta\theta \cdot \frac{9 \cdot q \cdot L^2}{80} "/>
+<img src="https://latex.codecogs.com/svg.latex? \delta W_{ext} = -\frac{q\cdot L}{2} \cdot \frac{\delta\theta \cdot 3}{5} \cdot \frac{L}{4} + \frac{5 \cdot q \cdot L}{8} \cdot \frac{\delta\theta \cdot 3}{5} \cdot \frac{5\cdot L}{16} + \cdot \frac{3 \cdot q \cdot L}{8} \cdot \delta\theta \cdot \frac{3 \cdot q \cdot L}{8} "/>
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? \delta W_{ext} = \delta\theta \cdot \frac{9 \cdot q \cdot L^2}{80} "/>
 
 We obtain:
 <br/><br/>
