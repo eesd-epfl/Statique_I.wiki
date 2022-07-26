@@ -2,61 +2,61 @@
 
 ## Question 1
 
-We name the reaction forces for the left support $R_{l,x}$, $R_{l,y}$ and $M_{l}$ and for the right support $R_{r,x}$ and $R_{r,y}$. The connection forces at the hinge for frame 3 are $R_{h,x}$ and $R_{h,y}$. In the calculations, we assume that all the forces are in the positive direction of the $x$ and $y$ axis. However, they are drawn in their actual direction in the figures.
+We name the reaction forces for the left support <img src="https://latex.codecogs.com/svg.latex? R_{l,x} "/>, <img src="https://latex.codecogs.com/svg.latex? R_{l,y} "/> and <img src="https://latex.codecogs.com/svg.latex? M_{l} "/> and for the right support <img src="https://latex.codecogs.com/svg.latex? R_{r,x} "/> and <img src="https://latex.codecogs.com/svg.latex? R_{r,y} "/>. The connection forces at the hinge for frame 3 are <img src="https://latex.codecogs.com/svg.latex? R_{h,x} "/> and <img src="https://latex.codecogs.com/svg.latex? R_{h,y} "/>. In the calculations, we assume that all the forces are in the positive direction of the x and y axis. However, they are drawn in their actual direction in the figures.
 
 ### Frame 1
 
-First, we calculate the moment $M_{l}$ using equilibrium of moments around the fixed end.
-\[M_{l} - F \cdot \frac{L}{2} - F \cdot \frac{L}{2} = 0\]
-\[M_{l} = - F \cdot L\]
+First, we calculate the moment <img src="https://latex.codecogs.com/svg.latex? M_{l} "/> using equilibrium of moments around the fixed end.
+<img src="https://latex.codecogs.com/svg.latex? M_{l} - F \cdot \frac{L}{2} - F \cdot \frac{L}{2} = 0 "/>
+<img src="https://latex.codecogs.com/svg.latex? M_{l} = - F \cdot L "/>
 
 Then, using equilibrium of forces along both axes, we can calculate the other reactions.
-\[R_{l,x} = -F\]
-\[R_{l,y} = F\]
+<img src="https://latex.codecogs.com/svg.latex? R_{l,x} = -F "/>
+<img src="https://latex.codecogs.com/svg.latex? R_{l,y} = F "/>
 
 ![D_1](https://user-images.githubusercontent.com/92794615/180957788-ecc1dea0-e85b-428b-a505-9e8a1421e19b.jpg)
 
 ### Frame 2
 
 Using equilibrium of moments around the left support, we can first calculate the reaction at the right support.
-\[R_{r,y} \cdot L - F \cdot \frac{L}{2} - F \cdot \frac{L}{2} = 0\]
-\[R_{r,y} = F\]
+<img src="https://latex.codecogs.com/svg.latex? R_{r,y} \cdot L - F \cdot \frac{L}{2} - F \cdot \frac{L}{2} = 0 "/>
+<img src="https://latex.codecogs.com/svg.latex? R_{r,y} = F "/>
 
 Then, using equilibrium of vertical forces, we obtain:
-\[R_{l,y} + R_{r,y} - F = 0\]
-\[R_{l,y} = 0\]
+<img src="https://latex.codecogs.com/svg.latex? R_{l,y} + R_{r,y} - F = 0 "/>
+<img src="https://latex.codecogs.com/svg.latex? R_{l,y} = 0 "/>
 
 Finally, using equilibrium of horizontal forces:
-\[R_{l_x} = - F\]
+<img src="https://latex.codecogs.com/svg.latex? R_{l_x} = - F "/>
 
 ![D_2](https://user-images.githubusercontent.com/92794615/180957829-2b8878fd-0173-4d45-b0ad-4489abaef0d0.jpg)
 
 ### Frame 3
 
-In this case, we need to explicitly solve a system of equations. The first step is to dislocate the structure at the hinge so that the connection forces appear. We obtain 2 systems: $\Omega_1$ and $\Omega_2$.
+In this case, we need to explicitly solve a system of equations. The first step is to dislocate the structure at the hinge so that the connection forces appear. We obtain 2 systems: <img src="https://latex.codecogs.com/svg.latex? \Omega_1 "/> and <img src="https://latex.codecogs.com/svg.latex? \Omega_2 "/>.
 
 ![D_3](https://user-images.githubusercontent.com/92794615/180957874-d137f995-441f-4120-addc-9a83b75751a3.jpg)
 
-First, we express $R_{h,x}$ in function of $R_{h,y}$ using equilibrium of moments at the right support on system $\Omega_2$.
-\[R_{h,x} \cdot \frac{L}{2} + R_{h,y} \cdot \frac{L}{2}\]
-\[R_{h,x} = - \frac{R_{h,y}}{2}\]
+First, we express <img src="https://latex.codecogs.com/svg.latex? R_{h,x} "/> in function of <img src="https://latex.codecogs.com/svg.latex? R_{h,y} "/> using equilibrium of moments at the right support on system <img src="https://latex.codecogs.com/svg.latex? \Omega_2 "/>.
+<img src="https://latex.codecogs.com/svg.latex? R_{h,x} \cdot \frac{L}{2} + R_{h,y} \cdot \frac{L}{2} "/>
+<img src="https://latex.codecogs.com/svg.latex? R_{h,x} = - \frac{R_{h,y}}{2} "/>
 
-Then using equilibrium of forces along both axes on system $\Omega_2$, we also express the reaction forces at the right support in function of $R_{h,y}$.
-\[R_{r,x} = R{h,x} = - \frac{R_{h,y}}{2}\]
-\[R_{r,y} = R_{h,y}\]
+Then using equilibrium of forces along both axes on system <img src="https://latex.codecogs.com/svg.latex? \Omega_2 "/>, we also express the reaction forces at the right support in function of <img src="https://latex.codecogs.com/svg.latex? R_{h,y} "/>.
+<img src="https://latex.codecogs.com/svg.latex? R_{r,x} = R{h,x} = - \frac{R_{h,y}}{2} "/>
+<img src="https://latex.codecogs.com/svg.latex? R_{r,y} = R_{h,y} "/>
 
-Then, using equilibrium of moments around the left support, we can calculate the value of $R_{h,y}$ and deduce $R_{h,x}$.
-\[-F\cdot \frac{L}{2} - F \cdot \frac{L}{2} - R_{h,x} \cdot L + R_{h,y} \cdot \frac{L}{2} = 0\]
-\[R_{h,y} = F\]
-\[R_{h,x} = -\frac{F}{2}\]
+Then, using equilibrium of moments around the left support, we can calculate the value of <img src="https://latex.codecogs.com/svg.latex? R_{h,y} "/> and deduce <img src="https://latex.codecogs.com/svg.latex? R_{h,x} "/>.
+<img src="https://latex.codecogs.com/svg.latex? -F\cdot \frac{L}{2} - F \cdot \frac{L}{2} - R_{h,x} \cdot L + R_{h,y} \cdot \frac{L}{2} = 0 "/>
+<img src="https://latex.codecogs.com/svg.latex? R_{h,y} = F "/>
+<img src="https://latex.codecogs.com/svg.latex? R_{h,x} = -\frac{F}{2} "/>
 
-Then, using equilibrium of forces along both axes on system $\Omega_1$, we calculate the reaction forces at the left support.
-\[R_{l,x} = - F - R_{h,x} = -\frac{F}{2}\]
-\[R_{l,y} = F - R{h,y} = 0\]
+Then, using equilibrium of forces along both axes on system <img src="https://latex.codecogs.com/svg.latex? \Omega_1 "/>, we calculate the reaction forces at the left support.
+<img src="https://latex.codecogs.com/svg.latex? R_{l,x} = - F - R_{h,x} = -\frac{F}{2} "/>
+<img src="https://latex.codecogs.com/svg.latex? R_{l,y} = F - R{h,y} = 0 "/>
 
 Finally, the reactions at the right support are:
-\[R_{r,x} = -\frac{F}{2}\]
-\[R_{r,y} = F\]
+<img src="https://latex.codecogs.com/svg.latex? R_{r,x} = -\frac{F}{2} "/>
+<img src="https://latex.codecogs.com/svg.latex? R_{r,y} = F "/>
 
 ![D_4](https://user-images.githubusercontent.com/92794615/180957931-e16f9743-bf6f-4e74-aa55-1de7ec84a28a.jpg)
 
