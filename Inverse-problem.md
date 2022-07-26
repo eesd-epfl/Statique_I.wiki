@@ -22,30 +22,22 @@ We obtain the values at the extremities:
 \[V(0) = -\frac{5}{8} \cdot q \cdot L\]
 \[V(L) = \frac{3}{8} \cdot q \cdot L\]
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/D_Inverse problem…_Solutions_Fig.1}}
-\end{figure}
+![E_1](https://user-images.githubusercontent.com/92794615/180958243-e25b89f4-a499-4280-9bff-4b23c9451385.jpg)
+
 
 ## Question 2
 
 A concentrated load applied on a beam causes a leap in the shear diagram with amplitude equal to the value of the force. To determine the direction of the concentrated load, the easiest way is to draw a small section of the beam and to draw the shear forces on either side. Using equilibrium of vertical forces, we instantly know the direction of the external load. An example of this procedure is given for the reaction at the second support.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/D_Inverse problem…_Solutions_Fig.2}}
-\end{figure}
+![E_2](https://user-images.githubusercontent.com/92794615/180958303-51b456c5-e2c8-41f9-9647-2d209b93bef4.jpg)
 
 When the shear diagram is linear, its slope is the value of the distributed load as $\frac{dV}{dx} = -q(x)$.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/D_Inverse problem…_Solutions_Fig.3}}
-\end{figure}
+![E_3](https://user-images.githubusercontent.com/92794615/180958327-90baa43c-a3c2-44c2-9863-f5edf7d6c55f.jpg)
 
 ## Question 3
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/D_Inverse problem…_Solutions_Fig.4}}
-\end{figure}
-
+![E_4](https://user-images.githubusercontent.com/92794615/180958359-87ea14e3-2c19-4bbb-8acc-bd8a7137a587.jpg)
 
 ## Question 4
 
@@ -53,9 +45,7 @@ When the shear diagram is linear, its slope is the value of the distributed load
 
 We begin by placing a hinge at point A and externalising the moment, obtaining the mechanism sketched below. The virtual rotation $\delta\theta$ at the first support is used to express the rotation of the hinge at point A and the displacement of the external forces.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/D_Inverse problem…_Solutions_Fig.5}}
-\end{figure}
+![E_5](https://user-images.githubusercontent.com/92794615/180958394-9a4bfcc1-3028-4217-a65b-bb9f8f0e80ec.jpg)
 
 Then we can calculate the internal and external virtual work:
 \[\delta W_{int} = - M_A \cdot 2 \cdot \delta\theta\]
@@ -69,9 +59,7 @@ As $\delta W_{int} + \delta W_{ext} = 0$, we obtain:
 
 We place a hinge at point B and externalise the moment $M_B$, obtaining the mechanism sketched below. The virtual rotation $\delta\theta$ at the fourth support is used to express the rotation of the hinge at point B and the displacement of the external forces. The distributed load is reduced to 2 concentrated loads on either side of the hinge.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/D_Inverse problem…_Solutions_Fig.6}}
-\end{figure}
+![E_6](https://user-images.githubusercontent.com/92794615/180958430-d3ef1ab0-b89e-418d-b0c8-b0e70e55c0a1.jpg)
 
 \[\delta W_{int} = - M_B \cdot \left( \delta\theta + \frac{\delta\theta \cdot 3}{5} \right) = -M_B \cdot \frac{8\cdot \delta\theta}{5}\]
 
