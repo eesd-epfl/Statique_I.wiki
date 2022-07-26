@@ -1,5 +1,3 @@
-<img src="https://latex.codecogs.com/svg.latex? xxx "/>
-
 ## Question 1
 
 We name the reaction forces for the left support <img src="https://latex.codecogs.com/svg.latex? R_{l,x} "/>, <img src="https://latex.codecogs.com/svg.latex? R_{l,y} "/> and <img src="https://latex.codecogs.com/svg.latex? M_{l} "/> and for the right support <img src="https://latex.codecogs.com/svg.latex? R_{r,x} "/> and <img src="https://latex.codecogs.com/svg.latex? R_{r,y} "/>. The connection forces at the hinge for frame 3 are <img src="https://latex.codecogs.com/svg.latex? R_{h,x} "/> and <img src="https://latex.codecogs.com/svg.latex? R_{h,y} "/>. In the calculations, we assume that all the forces are in the positive direction of the x and y axis. However, they are drawn in their actual direction in the figures.
