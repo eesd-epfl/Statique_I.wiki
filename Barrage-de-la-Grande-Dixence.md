@@ -1,4 +1,4 @@
-\subsection*{1}
+## Question 1
 
 The lateral thrust exerted by water on the side of the dam is a triangular load with maximum value $h \cdot \gamma_e \cdot g = h \cdot 1000 \cdot 10 = 10 \cdot h \; kN/m^2$. 
 
@@ -12,7 +12,7 @@ We assume performing the calculation on 1 m long representative segment of the d
 
 These loads can be reduced to equivalent concentrated loads that can be used to calculate the moment around B as depicted below.
 
-\subsection*{2}
+## Question 2
 
 The volume of concrete for a $1 \; m$ deep slice of dam is $v_c = \frac{b \cdot h}{2}$
 
@@ -20,7 +20,7 @@ Then, the weight of the dam is $v_c \cdot \gamma_c \cdot g = \frac{b \cdot h}{2}
 
 The centre of mass of the dam is that of a triangle, that is $\frac{2}{3} \cdot b$ away from $B$.
 
-\subsection*{3}
+## Question 3
 
 Once all the external loads are simplified into concentrated loads and drawn on the cross section of the dam, we can simply calculate the moment around $B$.
 
