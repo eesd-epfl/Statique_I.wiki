@@ -1,8 +1,8 @@
-## Question 1
+
 
 <img src="https://latex.codecogs.com/svg.latex? xxx "/>
 
-\subsection*{1}
+## Question 1
 
 First, the lateral distributed load exerted by the liquids should be computed. These loads are triangular with slope $\gamma_. \cdot g$. We perform the calculation on an assumed 1 m long representative segment. The maximum values (at the bottom of the tank) are:
 \begin{itemize}
@@ -20,7 +20,7 @@ As we only focus on the trap door, we can cut around it and calculate the extrem
     \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/F_Trappe séparant…_Solutions_Fig.2.jpg}}
 \end{figure}
 
-\subsection*{2}
+## Question 2
 
 The first step is to replace the distributed loads by equivalent concentrated loads. It is easier to separate the distributed load into a uniform load and a triangular load using the principle of superposition as the position of the concentrated loads can be found more quick this way than calculating based on a trapesoid.
 
@@ -37,7 +37,7 @@ Using equilibrium around the $x$ axis, we see that the resultant will have value
 \[0.5 \cdot 0.1 - 0.4 \cdot 0.1 + 2.1 \cdot 0.15 - 1.4 \cdot 0.15 = R \cdot z\]
 \[z = 0.14 \; m\]
 
-\subsection*{3}
+## Question 3
 
 The static system of the trap door with the resulting external load is as follow.
 
