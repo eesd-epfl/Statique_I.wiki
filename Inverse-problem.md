@@ -16,9 +16,13 @@ As we know the values of M(x) at the third support, at the local maximum and at 
 <br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? M(L) = a + b \cdot L + c \cdot L^2 = 0 "/>
 
-We find: <img src="https://latex.codecogs.com/svg.latex? M(x) = -\frac{q \cdot L^2}{8} + \frac{5 \cdot q \cdot L}{8} \cdot x - \frac{q}{2} \cdot x^2 "/>
+We find: 
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? M(x) = -\frac{q \cdot L^2}{8} + \frac{5 \cdot q \cdot L}{8} \cdot x - \frac{q}{2} \cdot x^2 "/>
 
-Therefore, <img src="https://latex.codecogs.com/svg.latex? V(x) = -\frac{dM(x)}{dx} = -\frac{5 \cdot q \cdot L}{8} + q \cdot x "/>
+Therefore, 
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? V(x) = -\frac{dM(x)}{dx} = -\frac{5 \cdot q \cdot L}{8} + q \cdot x "/>
 
 We obtain the values at the extremities:
 <br/><br/>
