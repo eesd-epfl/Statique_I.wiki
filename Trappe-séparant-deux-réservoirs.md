@@ -25,6 +25,7 @@ Using equilibrium around the $x$ axis, we see that the resultant will have value
 ![F_4](https://user-images.githubusercontent.com/92794615/180958628-79d5c6b5-2047-4e21-8172-29d95570886e.jpg)
 
 <img src="https://latex.codecogs.com/svg.latex? 0.5 \cdot 0.1 - 0.4 \cdot 0.1 + 2.1 \cdot 0.15 - 1.4 \cdot 0.15 = R \cdot z "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? z = 0.14 \; m "/>
 
 ## Question 3
