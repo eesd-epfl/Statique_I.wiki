@@ -4,9 +4,7 @@
 
 The following figure shows the distribution of the hydrostatic pressure applied on both tunnels. The depth $z_0$ is not known. It is therefore introduced as a variable. The hydrostatic pressure acts always orthogonal to the surface.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.8\paperwidth]{Figures_Solutions/G_Tunnel immergé_Solutions_Fig.1}}
-\end{figure}
+![G_1](https://user-images.githubusercontent.com/92794615/180958776-71612a30-2eba-4fec-999f-cef65d494b48.jpg)
 
 ## Question 2
 ### Rectangular tunnel
@@ -23,9 +21,7 @@ We formulate hydrostatic pressure on a small slice of tunnel.
 \[\lVert p(\alpha)\lVert = (z_0+\Delta z)\gamma_e=(z_0+r(1-cos\alpha))\gamma_e\]
 with $\Delta z = r(1-cos\alpha)$
 
-\begin{figure}[H]
-     \centerline{\includegraphics[width=.8\paperwidth]{Figures_Solutions/G_Tunnel immergé_Solutions_Fig.2}}
-\end{figure}
+![G_2](https://user-images.githubusercontent.com/92794615/180958848-ba913dc5-a515-4067-82f4-c308e9917647.jpg)
 
 As the horizontal component of the pressure is equal and opposite on both sides of the tunnel, we are only interested in the vertical component $p_v$.
 \[p_v(\alpha) =- \lVert p(\alpha) \lVert cos\alpha = -cos\alpha(z_0+r(1-cos\alpha))\gamma_e\]
@@ -48,9 +44,7 @@ The resultant force is equal to the volume of the tunnel multiplied by the densi
 
 The free body diagrams are given for both tunnels. They include the hydrostatic pressure, the selfweight of the tunnel $G_t$, the load applied within the tunnel $G_c$ and the forces in the cables $F_c$. The forces in the cables are divided by $6 \: m$ along the tunnel axis. All forces are therefore given in $kN/m$.
 
-\begin{figure}[H]
-     \centerline{\includegraphics[width=.89\paperwidth]{Figures_Solutions/G_Tunnel immergé_Solutions_Fig.3}}
-\end{figure}
+![G_3](https://user-images.githubusercontent.com/92794615/180958890-ae5f63c9-b61e-4423-ae68-f85dc9f02c0e.jpg)
 
 ### Rectangular tunnel
 
