@@ -10,8 +10,7 @@ We fix <img src="https://latex.codecogs.com/svg.latex? x=0 "/> at the level of t
 <br/><br/>
 As we know the values of M(x) at the third support, at the local maximum and at the fourth support, we can solve the following system:
 <br/><br/>
-<img src="https://latex.codecogs.com/svg.latex? 
-\systeme{M(0) = a = - \frac{q\cdot L^2}{8}, M(\frac{5 \cdot L}{8}) = a + b \cdot \frac{5 \cdot L}{8} + c \cdot \frac{25 \cdot L^2}{64} = \frac{9 \cdot q \cdot L^2}{128}, M(L) = a + b \cdot L + c \cdot L^2 = 0}
+<img src="https://latex.codecogs.com/svg.latex? \systeme{M(0) = a = - \frac{q\cdot L^2}{8}, M(\frac{5 \cdot L}{8}) = a + b \cdot \frac{5 \cdot L}{8} + c \cdot \frac{25 \cdot L^2}{64} = \frac{9 \cdot q \cdot L^2}{128}, M(L) = a + b \cdot L + c \cdot L^2 = 0}
  "/>
 
 We find: <img src="https://latex.codecogs.com/svg.latex? M(x) = -\frac{q \cdot L^2}{8} + \frac{5 \cdot q \cdot L}{8} \cdot x - \frac{q}{2} \cdot x^2 "/>
