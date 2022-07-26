@@ -25,5 +25,5 @@ Once all the external loads are simplified into concentrated loads and drawn on 
 ![H_2](https://user-images.githubusercontent.com/92794615/180959025-38b30f25-bbda-482d-98a4-2f822b1594cf.jpg)
 
 <img src="https://latex.codecogs.com/svg.latex? M_B = - 5 \cdot h^2 \cdot \frac{h}{3} - 5\cdot h \cdot b \cdot \frac{2\cdot b}{3} + 12.5 \cdot h \cdot b \cdot \frac{2\cdot b}{3} " />
-
+<br/><br/>
 The dam does not uplift if and only if <img src="https://latex.codecogs.com/svg.latex? M_B \geq 0 " />. We find <img src="https://latex.codecogs.com/svg.latex? h \leq \sqrt{3} \cdot b " />
