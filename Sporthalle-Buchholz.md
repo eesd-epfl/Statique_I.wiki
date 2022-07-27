@@ -1,30 +1,19 @@
-\subsection*{1}
+## Question 1
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.1.pdf}}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/181195714-2bb27137-dfc3-480d-8a51-e8875a5b574b.jpg)
 
-\subsection*{2}
+## Question 2
 
-Nombre d'éléments: 3
-
-
-Nombre d'équations d'équilibre par élément (dans un plan): 3
-
-Nombre d'équations d'équilibre N = 3 x 3 = 9
-
-
-Nombre de réaction d'appuis: 6
-
-Nombre de réactions aux nœuds: 4
-
- Nombre d'inconnues statiques U = 6 + 4 = 10
-  
-
-Système à N équations pour U inconnues U -- N = 10 -- 9 = 1 système
+* Nombre d'éléments: 3
+* Nombre d'équations d'équilibre par élément (dans un plan): 3
+* Nombre d'équations d'équilibre <img src="https://latex.codecogs.com/svg.latex? N = 3 \cdot 3 = 9 "/>
+* Nombre de réaction d'appuis: 6
+* Nombre de réactions aux nœuds: 4
+* Nombre d'inconnues statiques <img src="https://latex.codecogs.com/svg.latex? U = 6 + 4 = 10 "/>
+* Système à N équations pour U inconnues <img src="https://latex.codecogs.com/svg.latex? U - N = 10 - 9 = 1 "/> système
 hyperstatique de degré 1
 
-\subsection*{3}
+## Question 3
 
 Cette donnée supplémentaire élimine une inconnue dans le système
 d'équations d'équilibre. Le nombre d'inconnues de réaction d'appuis
@@ -32,12 +21,13 @@ passe alors de 6 à 5. Ainsi le nombre d'équations d'équilibre est égal
 au nombre d'inconnues et le système peut alors être résolu de la même
 manière qu'un système isostatique.
 
-
-\subsection*{4}
+## Question 4
 
 Nous avons donc:
-\[V_{B} = 41.35\ kN\]
-\[H_{A} = 0\ kN\]
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? V_{B} = 41.35\ kN "/>
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? H_{A} = 0\ kN "/>
 
 
 Pour résoudre le problème, Il faut séparer le système en 3
@@ -46,63 +36,37 @@ les forces au droit de ces rotules. Nous obtenons alors 9 équations
 d'équilibre pour 8 inconnues (2 réactions verticales, 2 horizontales, 2
 forces en D et 2 en F).
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.2.pdf}}\\[1mm]
-  \centering {Diagramme des moments}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/181195759-38faeb61-988f-46fb-b7be-c7bb40da2068.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.3.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort tranchant}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 3](https://user-images.githubusercontent.com/92794615/181195773-f4d9ca44-74bb-4b75-aaf7-0bb57507d16e.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.4.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort normal}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 4](https://user-images.githubusercontent.com/92794615/181195789-07f1b068-129c-410d-95e9-eabe8b39dd4f.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.5.pdf}}\\[1mm]
-  \centering {Réactions d'appuis}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 5](https://user-images.githubusercontent.com/92794615/181195800-fcb2fea0-004b-43d7-aee4-87080f064c32.jpg)
 
-\subsection*{5}
+## Question 5
 
 Nous avons donc la répartition de charge de neige suivante,
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.6.pdf}}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 6](https://user-images.githubusercontent.com/92794615/181195868-e3b9a692-e623-4b26-b414-eb1e82ce120b.jpg)
 
-Nous savons que,
-\[V_{A} = 4.37\ kN\]
-\[V_{B} = 30.41\ kN\]
-\[V_{C} = 26.72\ kN\]
+Nous savons que
+<img src="https://latex.codecogs.com/svg.latex? V_{A} = 4.37\ kN "/>
+<img src="https://latex.codecogs.com/svg.latex? V_{B} = 30.41\ kN "/>
+<img src="https://latex.codecogs.com/svg.latex? V_{C} = 26.72\ kN "/>
 
 et de l'exercice précédent,
-\[H_{A} = 0\ kN\]
+<img src="https://latex.codecogs.com/svg.latex? H_{A} = 0\ kN "/>
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.7.pdf}}\\[1mm]
-  \centering {Diagramme des moments}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 7](https://user-images.githubusercontent.com/92794615/181195907-f2339e4e-cfee-4059-be5d-34449ba2467a.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.8.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort tranchant}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 8](https://user-images.githubusercontent.com/92794615/181195925-25eea623-9695-4741-abc0-242c63a481f4.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.9.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort normal}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 9](https://user-images.githubusercontent.com/92794615/181195955-4639789d-69f1-4d0d-b819-a437b0875055.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.10.pdf}}\\[1mm]
-  \centering {Réactions d'appuis}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 10](https://user-images.githubusercontent.com/92794615/181195964-32533ff7-2317-4fe5-a96f-938c64cc5b8d.jpg)
 
-\subsection*{6}
+## Question 6
 
 Nous voyons que la partie droite de la structure (à droite du point F)
 est soumise aux mêmes efforts que dans la question précédente. La rotule
@@ -116,7 +80,7 @@ sont appliquées directement mais aussi des charges qui sont appliquées
 sur la partie de droite car celle-ci est appuyée par le biais de la
 rotule en F sur la partie gauche de la structure.
 
-\subsection*{7}
+## Question 7
 
 Nous voyons tout de suite au point que la colonne de gauche est
 «soulagée» par l'application d'une charge plus importante sur la
@@ -134,7 +98,7 @@ structure viendra certainement compenser l'effort de traction dans le
 cas présent mais il est important de vérifier tous les cas possibles
 lors d'un dimensionnement.
 
-\subsection*{8}
+## Question 8
 
 Une première approche simple avec des inerties constantes est importante
 pour comprendre le fonctionnement global de cette structure. Cette
@@ -157,25 +121,13 @@ modèle de calcul avec inerties variables.
 Note: Ci-après les calculs de la question 4 en
 tenant compte des inerties variables.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.21.pdf}}\\[1mm]
-  \centering {Modèle à inerties variables}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 21](https://user-images.githubusercontent.com/92794615/181196017-b00cf3a5-9c6b-49d1-95d4-966bbd0683f8.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.22.pdf}}\\[1mm]
-  \centering {Diagramme des moments}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 22](https://user-images.githubusercontent.com/92794615/181196034-08e3b154-2095-4262-abd9-0cdd620b01f5.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.23.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort tranchant}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 23](https://user-images.githubusercontent.com/92794615/181196056-a6492320-2d7f-4ca7-8a44-b16b5e448984.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/K_Sporthalle Buchholz_Solutions_Fig.24.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort normal}
-\end{figure}
+![K_Sporthalle Buchholz_Solutions_Fig 24](https://user-images.githubusercontent.com/92794615/181196077-70f5456f-ea46-4c7d-b534-2e4af76f3a92.jpg)
 
 Nous voyons dans la comparaison entre les résultats obtenus à la
 question 4 et ceux obtenus ici que, comme nous le pensions, plus
