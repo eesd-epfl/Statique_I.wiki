@@ -1,4 +1,4 @@
-\subsection*{1}
+## Question 1
 
 To draw the line of influence of the moment at point A, we introduce a hinge at point A and apply a unit rotation to it. In this case, the value we can read at a given point is the moment created at A by a unit load located at this point. 
 
@@ -14,7 +14,7 @@ To draw the line of influence of the moment at point B, we do the same as previo
     \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/P_Longitudinal design_Solutions_Fig.2.jpg}}
 \end{figure}
 
-\subsection*{2}
+## Question 2
 
 The defining load model is the one which creates the most important moment at A or B. Using the lines of influence, we can place both load models where they seem most unfavourable separately. We choose their placement by making sure the most important loads are where the moment they create (given by the line of influence) is the most important.\\
 
@@ -68,7 +68,7 @@ Finally,
 
 The second model is determinant in this case so it should be used to design the bars which are directly above the struts.
 
-\subsection*{3}
+## Question 3
 
 To calculate the moments in bars 1 and 2, there is no need to take in consideration the geometry of the truss. 
 
@@ -82,7 +82,7 @@ Then, the normal force in members 1 and 2 is the same and its value is $\frac{M}
 
 We can find instinctively the direction of the forces: as the beam will deflect downwards, bar 2 will be in traction and bar 1 in compression.
 
-\subsection*{4}
+## Question 4
 
 Graphic statics is a very powerful and quick way to calculate forces inside of a truss because it is based on drawing rather than on trigonometry and solving equations. It can be done on a piece paper with a satisfactory precision but also on a CAD software to obtain exact values. \\
 
