@@ -13,11 +13,11 @@ we find:
 
 * Equilibrium of forces along x:
 <br/><br/>    
-<img src="https://latex.codecogs.com/svg.latex? H - 8 \cdot 10 - 30 + 2 \cdot 20 - 10 = 0 "/>
+     <img src="https://latex.codecogs.com/svg.latex? H - 8 \cdot 10 - 30 + 2 \cdot 20 - 10 = 0 "/>
 <br/><br/>
-> we find:
+     we find:
 <br/><br/>    
-<img src="https://latex.codecogs.com/svg.latex? H=80 \; kN "/>
+     <img src="https://latex.codecogs.com/svg.latex? H=80 \; kN "/>
 <br/><br/>
 
 * Equilibrium of forces along y:
