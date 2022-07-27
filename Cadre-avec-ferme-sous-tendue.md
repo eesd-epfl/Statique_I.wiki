@@ -107,10 +107,13 @@ A l'angle, le moment est
 <br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? M = -F_{x,sup} \cdot sin(\alpha) \frac{17/2}{cos(\alpha)} + q_{neige,1,perp} \cdot \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} = 0 \; kNm "/>
 
+### Diagramme des moments
 ![I_Cadre avec…_Solutions_Fig 8](https://user-images.githubusercontent.com/92794615/181185137-8148a15c-d9ca-495a-87ad-47fed0b10eb6.jpg)
 
+### Diagramme de l’effort tranchant
 ![I_Cadre avec…_Solutions_Fig 9](https://user-images.githubusercontent.com/92794615/181185169-df5463c8-3ec5-4366-b258-9324d64d279f.jpg)
 
+### Diagramme de l’effort normal
 ![I_Cadre avec…_Solutions_Fig 10](https://user-images.githubusercontent.com/92794615/181185188-d7d4d1f6-a806-402d-b238-3e7871f09b59.jpg)
 
 ## Question 4
@@ -161,10 +164,13 @@ Cela revient au même que de comprimer le câble depuis l’extérieur. La « no
 
 Le système expliqué à la question précédente montre que celui-ci est isostatique car l’on remplace le câble par des forces appliquées connues sur le cadre.
 
+### Diagramme des moments
 ![I_Cadre avec…_Solutions_Fig 14](https://user-images.githubusercontent.com/92794615/181185317-b4f90322-38dc-487d-bde5-f0c5865bce87.jpg)
 
+### Diagramme de l’effort tranchant
 ![I_Cadre avec…_Solutions_Fig 16](https://user-images.githubusercontent.com/92794615/181185608-a20dc4a8-44c7-4b46-978e-01c37588e702.jpg)
 
+### Diagramme de l’effort normal 
 ![I_Cadre avec…_Solutions_Fig 15](https://user-images.githubusercontent.com/92794615/181185579-ce1de2f7-c52a-4aeb-b11b-b70ad1b565d8.jpg)
 
 ## Question 9
