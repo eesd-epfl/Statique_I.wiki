@@ -16,7 +16,6 @@
 * [Cadre avec pont-roulant](https://github.com/eesd-epfl/Statique_I/wiki/Cadre-avec-pont-roulant)
 * [Sporthalle Buchholz](https://github.com/eesd-epfl/Statique_I/wiki/Sporthalle-Buchholz)
 ### Structures en béton
-Strut-and-tie models
 * [Static analysis of a frame](https://github.com/eesd-epfl/Statique_I/wiki/Static-analysis-of-a-frame)
 * [Simplified analysis of a concrete slab](https://github.com/eesd-epfl/Statique_I/wiki/Simplified-analysis-of-a-concrete-slab)
 * [Strut-and-tie models](https://github.com/eesd-epfl/Statique_I/wiki/Strut-and-tie-models)
