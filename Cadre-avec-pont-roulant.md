@@ -151,6 +151,7 @@ extérieures.
 <img src="https://latex.codecogs.com/svg.latex? \sum_{}^{}M_{z,F} = 0 = M + R_{C,y}*0.5 \rightarrow M = - 15.6*0.5 = - 7.8\ kNm "/>
 <br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? \sum_{}^{}F_{y,F} = 0 = {- R}_{B,y} + R_{D,y} + N \rightarrow N = R_{B,y} - R_{D,y} = 29.2 - 29.4 = - 0.2\ kN "/>
+
 ### Diagramme des moments (pont roulant)
 
 ![J_Cadre avec…_Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/181192825-149ef704-dc8a-4753-afb4-4461322da60a.jpg)
