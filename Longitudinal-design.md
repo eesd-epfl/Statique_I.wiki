@@ -8,7 +8,7 @@ The direction in which we draw the line is not too important because we can alwa
 
 To draw the line of influence of the moment at point B, we do the same as previously.
 
-![O_Static systems…_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/181263851-ecac96f0-63c6-4266-aed2-9b8371f5696d.jpg)
+![P_Longitudinal design_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/181264548-71cc074a-4394-4ec3-9ec8-03ad02f20312.jpg)
 
 ## Question 2
 
