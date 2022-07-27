@@ -23,12 +23,12 @@ The moment at the base of the wall for this load case is <img src="https://latex
 ## Question 3
 
 Using equilibrium of vertical forces, we know that <img src="https://latex.codecogs.com/svg.latex? F_y "/> is the total weight of the wall and the foundations. That is:<br/><br/>
-<img src="https://latex.codecogs.com/svg.latex? F_y = (0.3 \cdot 4 + 0.3 \cdot b) \cdot 25 "/><br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? F_y = (0.3 \cdot 4 + 0.3 \cdot b) \cdot 25 "/>
 
 Similarly, we understand that <img src="https://latex.codecogs.com/svg.latex? F_x "/> is the shear force at the base of the wall. That is <img src="https://latex.codecogs.com/svg.latex? F_x = \frac{40 \cdot 4}{2} = 80 \;kN "/>
 
 The moment created by <img src="https://latex.codecogs.com/svg.latex? F_x "/> and <img src="https://latex.codecogs.com/svg.latex? F_y "/> around the base of the wall should be equal to M in order to prevent the wall from rotating. That is to say:<br/><br/>
-<img src="https://latex.codecogs.com/svg.latex? F_x \cdot \frac{b}{2} - F_y \cdot 0.15 = M "/><br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? F_x \cdot \frac{b}{2} - F_y \cdot 0.15 = M "/>
 or:
 <img src="https://latex.codecogs.com/svg.latex? (0.3 \cdot 4 + 0.3 \cdot b) \cdot 25 - 80 \cdot 0.15 = 107 "/><br/><br/>
 finally, we find:
