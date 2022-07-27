@@ -1,3 +1,5 @@
+This wiki presents the solutions for the [Statique exercices](https://github.com/eesd-epfl/Statique_I/Statique_booklet.pdf)
+
 # Solutions to the exercices
 
 ### Structural Mechanics
