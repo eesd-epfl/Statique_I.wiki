@@ -12,6 +12,9 @@
 * [Tunnel immergé](https://github.com/eesd-epfl/Statique_I/wiki/Tunnel-immergé)
 * [Barrage de la Grande-Dixence](https://github.com/eesd-epfl/Statique_I/wiki/Barrage-de-la-Grande-Dixence)
 ### Structures en métal
+* [Cadre avec ferme sous-tendue](https://github.com/eesd-epfl/Statique_I/wiki/Cadre-avec-ferme-sous-tendue})
+* [Cadre avec pont-roulant](https://github.com/eesd-epfl/Statique_I/wiki/Cadre-avec-pont-roulant)
+* [Sporthalle Buchholz](https://github.com/eesd-epfl/Statique_I/wiki/Sporthalle-Buchholz)
 ### Structures en béton
 
 ### Conception des ponts
