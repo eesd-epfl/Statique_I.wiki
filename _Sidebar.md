@@ -1,3 +1,4 @@
+![68747470733a2f2f692e676f6f706963732e6e65742f78454165702e706e67](https://user-images.githubusercontent.com/92794615/181251516-05d8d4b2-97da-4622-9d8b-949552c0570d.png)
 # [Home](https://github.com/eesd-epfl/Statique_I/wiki/Home)
 
 # Solutions to the exercices
