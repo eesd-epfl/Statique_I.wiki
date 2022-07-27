@@ -30,8 +30,7 @@ La répartition de la charge étant symétrique et parallèle à l’axe vertica
 
 ## Question 3
 
-Il est dans un premier temps nécessaire de rabattre la charge sur les pans de la ferme. L’angle entre la poutre principale de la ferme et le tirant <br/><br/>
-<img src="https://latex.codecogs.com/svg.latex? \alpha=arctan \left(\frac{2.5}{17/2}\right) "/>.
+Il est dans un premier temps nécessaire de rabattre la charge sur les pans de la ferme. L’angle entre la poutre principale de la ferme et le tirant <img src="https://latex.codecogs.com/svg.latex? \alpha=arctan \left(\frac{2.5}{17/2}\right) "/>.
 
 ![I_Cadre avec…_Solutions_Fig 2(1)](https://user-images.githubusercontent.com/92794615/181185012-1f1359d0-6216-4a0c-a8dc-53d5a3c2344c.jpg)
 
