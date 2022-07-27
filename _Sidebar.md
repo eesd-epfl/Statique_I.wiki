@@ -7,6 +7,7 @@
 * [Portal frames and support systems](https://github.com/eesd-epfl/Statique_I/wiki/Portal-frames-and-support-systems)
 * [Inverse problem](https://github.com/eesd-epfl/Statique_I/wiki/Inverse-problem)
 ### Statique II
+* [Isostatic, hyperstatic systems, and mechanisms](https://github.com/eesd-epfl/Statique_I/wiki/Isostatic,-hyperstatic-systems,-and-mechanisms)
 ### Hydraulics
 * [Trappe séparant deux réservoirs](https://github.com/eesd-epfl/Statique_I/wiki/Trappe-séparant-deux-réservoirs)
 * [Tunnel immergé](https://github.com/eesd-epfl/Statique_I/wiki/Tunnel-immergé)
