@@ -14,22 +14,22 @@ Now using the differential equations for equilibrium, we know that:
 
 ## Question 2
 
-To determine the defining load case, it is always a good idea to trace the line of influence. To draw the line of influence of the maximum moment, we introduce a rotation at the base of the wall. We instantly see that the defining load case is when one of the reservoirs is full and the other empty. We choose to fill reservoir 1 so we have $h_1 = 4 \;m$ and $h_2 = 0 \; m$.
+To determine the defining load case, it is always a good idea to trace the line of influence. To draw the line of influence of the maximum moment, we introduce a rotation at the base of the wall. We instantly see that the defining load case is when one of the reservoirs is full and the other empty. We choose to fill reservoir 1 so we have <img src="https://latex.codecogs.com/svg.latex? h_1 = 4 \;m "/> and <img src="https://latex.codecogs.com/svg.latex? h_2 = 0 \; m "/>.
 
 ![T_Dimensionnement d’une…_Solutions_Fig 3](https://user-images.githubusercontent.com/92794615/181265405-db1f7dfb-4069-44ce-8490-76c85d0a8e36.jpg)
 
-The moment at the base of the wall for this load case is $M=\frac{40 \cdot 4}{2} \cdot 4 \cdot \frac{1}{3} = 107 \; kNm$.
+The moment at the base of the wall for this load case is <img src="https://latex.codecogs.com/svg.latex? M=\frac{40 \cdot 4}{2} \cdot 4 \cdot \frac{1}{3} = 107 \; kNm "/>.
 
 ## Question 3
 
-Using equilibrium of vertical forces, we know that $F_y$ is the total weight of the wall and the foundations. That is:
-\[F_y = (0.3 \cdot 4 + 0.3 \cdot b) \cdot 25\]
+Using equilibrium of vertical forces, we know that <img src="https://latex.codecogs.com/svg.latex? F_y "/> is the total weight of the wall and the foundations. That is:<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? F_y = (0.3 \cdot 4 + 0.3 \cdot b) \cdot 25 "/><br/><br/>
 
-Similarly, we understand that $F_x$ is the shear force at the base of the wall. That is $F_x = \frac{40 \cdot 4}{2} = 80 \;kN$
+Similarly, we understand that <img src="https://latex.codecogs.com/svg.latex? F_x "/> is the shear force at the base of the wall. That is <img src="https://latex.codecogs.com/svg.latex? F_x = \frac{40 \cdot 4}{2} = 80 \;kN "/>
 
-The moment created by $F_x$ and $F_y$ around the base of the wall should be equal to $M$ in order to prevent the wall from rotating. That is to say:
-\[F_x \cdot \frac{b}{2} - F_y \cdot 0.15 = M\]
+The moment created by <img src="https://latex.codecogs.com/svg.latex? F_x "/> and <img src="https://latex.codecogs.com/svg.latex? F_y "/> around the base of the wall should be equal to M in order to prevent the wall from rotating. That is to say:<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? F_x \cdot \frac{b}{2} - F_y \cdot 0.15 = M "/><br/><br/>
 or:
-\[(0.3 \cdot 4 + 0.3 \cdot b) \cdot 25 - 80 \cdot 0.15 = 107\]
+<img src="https://latex.codecogs.com/svg.latex? (0.3 \cdot 4 + 0.3 \cdot b) \cdot 25 - 80 \cdot 0.15 = 107 "/><br/><br/>
 finally, we find:
-\[b=4.0 \;m\]
+<img src="https://latex.codecogs.com/svg.latex? b=4.0 \;m "/><br/><br/>
