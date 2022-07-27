@@ -38,7 +38,7 @@ The deformed shape is obtained from the moment diagram. At the hinges, the right
 
 If we remove the two hinges, we know that the frame will deform differently. We begin by drawing the deformed shape instinctively. The main difference is that the right angle will be conserved at the corners of the frame. This has an effect on the curvature and therefore on the moment diagram. We can consider that the shape of the moment diagram does not change but the values at the corners of the frame are not forced to 0. Using that, we can modify the moment diagram obtained previously and adapt it so it produces the deformed shape of the hyperstatic frame. 
 
-![L_13](https://user-images.githubusercontent.com/92794615/181259668-3846283e-14c3-44b1-89dc-ac3376c91113.jpg)
+![L_11](https://user-images.githubusercontent.com/92794615/181260227-0a635f5c-4373-44af-9c76-1b788f05e53b.jpg)
 
 ![L_10](https://user-images.githubusercontent.com/92794615/181259688-2b75182f-f138-47c2-9bca-9cc49e296269.jpg)
 
