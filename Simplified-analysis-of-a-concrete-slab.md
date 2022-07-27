@@ -1,6 +1,6 @@
 ## Question 1
 
-First, we calculate the reactions of the beam using equilibrium of moments. Second, we calculate the shear diagram which gives us the point where the moment is maximum in the 5 m span. Third, we can draw the moment diagram. All the exterior and internal forces are usually expressed per meter of slab. This means that distributed loads are in kN/m<img src="https://latex.codecogs.com/svg.latex? ^2" />, shear force in kN/m and moments in kNm/m. In this case, the strip is already 1 m wide so there is no difference between expressing them per meter or not.
+First, we calculate the reactions of the beam using equilibrium of moments. Second, we calculate the shear diagram which gives us the point where the moment is maximum in the 5 m span. Third, we can draw the moment diagram. All the exterior and internal forces are usually expressed per meter of slab. This means that distributed loads are in <img src="https://latex.codecogs.com/svg.latex?kN/m^2" />, shear force in kN/m and moments in kNm/m. In this case, the strip is already 1 m wide so there is no difference between expressing them per meter or not.
 
 \begin{figure}[H]
     \centerline{\includegraphics[width=.7\paperwidth]{Figures_Solutions/M_Simplified analysis…_Solutions_Fig.1.jpg}}
