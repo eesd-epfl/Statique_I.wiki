@@ -52,7 +52,6 @@ forces en D et 2 en F).
 
 Nous avons donc la répartition de charge de neige suivante,
 
-### Question 1
 ![K_Sporthalle Buchholz_Solutions_Fig 6](https://user-images.githubusercontent.com/92794615/181195868-e3b9a692-e623-4b26-b414-eb1e82ce120b.jpg)
 
 Nous savons que
