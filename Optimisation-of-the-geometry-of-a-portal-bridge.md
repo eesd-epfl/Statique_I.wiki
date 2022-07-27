@@ -1,6 +1,4 @@
-\subsection{Optimisation of the geometry of a portal bridge}
-
-\subsection*{1}
+## Question 1
 
 To check if the structure is isostatic, we first verify that it is not a mechanism. As this is not the case, we can dislocate the structure at the supports and hinges and externalise the reactions. We obtain the following:
 
@@ -10,7 +8,7 @@ To check if the structure is isostatic, we first verify that it is not a mechani
 
 The number of unknowns is $9$ and the number of equations $3\cdot 3=9$. The structure is isostatic.
 
-\subsection*{2}
+## Question 2
 
 To determine the value of $a$, we express the moments for a uniformly distributed load $q$ at points A and B in function of $a$ and solve the equation so they are equal.\\
 
@@ -26,7 +24,7 @@ This optimisation is a good idea as it means we can keep the same dimensions for
 
 However, we should also verify that the reactions at the supports are never in traction as this poses construction and durability issues.
 
-\subsection*{3}
+## Question 3
 
 We draw the lines of influence by placing a simple cut which corresponds to the internal forces for which we want to draw the line at the point we want to check. We then introduce a displacement. Here, we do not really need to read values but only to understand where the loads should be placed so they are the most unfavourable.
 
