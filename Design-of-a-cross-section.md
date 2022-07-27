@@ -1,4 +1,4 @@
-\subsection*{1}
+## Question 1
 
 The line of influence of the mid-span moment is obtained by placing a hinge at mid-span and introducing a unit rotation. In this case, we do not need the numerical values of the line of influence but only their shape to understand the functioning of the slabs and where to place the loads.
 
@@ -18,7 +18,7 @@ For the line of influence of the shear force at the left-hand support, we introd
     \centerline{\includegraphics[width=.9\paperwidth]{Figures_Solutions/Q_Design of…_Solutions_Fig.3.jpg}}
 \end{figure}
 
-\subsection*{2}
+## Question 2
 
 When the slab is $25 \; cm$ thick, its weight for a 1 meter deep slice is $0.25 \cdot 25 = 6.25 \; kN/m$. Similarly, when it becomes $45 \; cm$ thick, it weights $0.45 \cdot 25 = 11.25 \; kN/m$. Therefore, the self-weight of the slab can be modelled with the following load. 
 
@@ -31,7 +31,7 @@ To simplify the calculations, we can average this load over the length of the sl
 Therefore, the average distributed load is:
 \[g = \frac{G}{L} = \frac{70.25}{9} = 7.8 \;kN/m\]
 
-\subsection*{3}
+## Question 3
 
 To determine the most unfavourable placement of lanes, we follow these steps:
 \begin{itemize}
@@ -46,7 +46,7 @@ The following determinant placement of loads were found (from left to right: mid
     \centerline{\includegraphics[width=.8\paperwidth]{Figures_Solutions/Q_Design of…_Solutions_Fig.6.jpg}}
 \end{figure}
 
-\subsection*{4}
+## Question 4
 
 To calculate the design mid-span moment, the loads we place on the beam are: the averaged self-weight of $7.8 \;kN/m$, the asphalt load of $3 \;kN/m$, the distributed traffic loads $8.1 \;kN/m$ and the two axle loads $\frac{Q}{2} = 135\;kN$.
 
@@ -59,7 +59,7 @@ We first calculate the reaction forces:
 We can then calculate the mid-span moment by making a section at mid-span and using equilibrium of one of the fragments:
 \[M = -10.8 \cdot \frac{\left(2.4+0.6+3/2\right)^2}{2} + 196 \cdot \left(0.6 + 3/2\right)- 8.1 \cdot \frac{\left(3/2\right)^2}{2} - 135 \cdot 2/2 = 158 \; kNm\]
 
-\subsection*{5}
+## Question 5
 
 This type of model is very appropriate for distributed forces (both dead weight and distributed traffic loads). However, it is not entirely realistic when we model concentrated traffic loads. 
 
