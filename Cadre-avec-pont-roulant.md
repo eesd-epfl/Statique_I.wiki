@@ -152,58 +152,29 @@ extérieures.
 <br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? \sum_{}^{}F_{y,F} = 0 = {- R}_{B,y} + R_{D,y} + N \rightarrow N = R_{B,y} - R_{D,y} = 29.2 - 29.4 = - 0.2\ kN "/>
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.1.pdf}}\\[1mm]
-  \centering {Diagramme des moments (pont roulant)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/181192825-149ef704-dc8a-4753-afb4-4461322da60a.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.2.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort tranchant (pont roulant)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/181192811-7e85d74f-554a-4f45-90b7-d65698809da4.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.3.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort normal (pont roulant)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 3](https://user-images.githubusercontent.com/92794615/181192785-4b00cfc3-0299-4ba3-a799-07fe773d8991.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.4.pdf}}\\[1mm]
-  \centering {Diagramme des moments (cadre)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 4](https://user-images.githubusercontent.com/92794615/181192742-26be7510-8558-477a-9cb3-4eb1db0c4096.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.5.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort tranchant (cadre)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 5](https://user-images.githubusercontent.com/92794615/181192725-a632173d-21f1-4ea6-b168-c05ce28fd0da.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.7.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort normal (cadre)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 7](https://user-images.githubusercontent.com/92794615/181192711-a6c49902-0a5e-4286-9f94-27edb888dace.jpg)
 
 ## Question 4
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.6.pdf}}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 6](https://user-images.githubusercontent.com/92794615/181192683-f4b59e46-033a-45c8-9503-9d0423a828a2.jpg)
 
 ## Question 5
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.8.pdf}}\\[1mm]
-  \centering {Diagramme des moments}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 8](https://user-images.githubusercontent.com/92794615/181192632-ccc3e721-27de-486a-b2e1-e95716b7200d.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.9.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort tranchant}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 9](https://user-images.githubusercontent.com/92794615/181192610-6832485c-f112-4655-9a84-ce2467ec8693.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.10.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort normal}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 10](https://user-images.githubusercontent.com/92794615/181192589-c9302499-94f3-41d7-af57-ae24565888a8.jpg)
 
 ## Question 6
 Les charges de vent peuvent créer des dépressions importantes. Les
@@ -217,41 +188,21 @@ important de considérer les efforts de traction engendrés par le vent.
 
 ## Question 7
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.11.pdf}}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 11](https://user-images.githubusercontent.com/92794615/181192507-9e30527b-fd29-4c42-a23b-834cb8c16d18.jpg)
 
 ## Question 8
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.12.pdf}}\\[1mm]
-  \centering {Diagramme des moments (cadre)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 12](https://user-images.githubusercontent.com/92794615/181192494-885eab14-0372-4a4e-8dd6-7e8376d47e31.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.13.pdf}}\\[1mm]
-  \centering {Diagramme des moments (pont roulant et corbeaux)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 13](https://user-images.githubusercontent.com/92794615/181192463-4825a5c2-3b93-4812-afa8-5c5502dbacba.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.14.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort tranchant (cadre)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 14](https://user-images.githubusercontent.com/92794615/181192436-5dbce21f-d462-4c2e-b5a7-f9da975ced9d.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.15.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort tranchant (pont roulant et corbeaux)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 15](https://user-images.githubusercontent.com/92794615/181192419-cffe8beb-63a5-4ade-8e6e-2b8b75b9f631.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.16.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort normal (cadre)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 16](https://user-images.githubusercontent.com/92794615/181192393-a2b3ed88-c88d-4eac-a877-96c610d3c70c.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/J_Cadre avec…_Solutions_Fig.17.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort normal (pont roulant et corbeaux)}
-\end{figure}
+![J_Cadre avec…_Solutions_Fig 17](https://user-images.githubusercontent.com/92794615/181192379-b9a5d1b9-9ec5-44a3-990e-dadc76d65101.jpg)
 
 ## Question 9
 
