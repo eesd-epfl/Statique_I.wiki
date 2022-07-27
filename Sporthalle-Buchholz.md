@@ -36,18 +36,23 @@ les forces au droit de ces rotules. Nous obtenons alors 9 équations
 d'équilibre pour 8 inconnues (2 réactions verticales, 2 horizontales, 2
 forces en D et 2 en F).
 
+### Diagramme des moments
 ![K_Sporthalle Buchholz_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/181195759-38faeb61-988f-46fb-b7be-c7bb40da2068.jpg)
 
+### Diagramme de l’effort tranchant
 ![K_Sporthalle Buchholz_Solutions_Fig 3](https://user-images.githubusercontent.com/92794615/181195773-f4d9ca44-74bb-4b75-aaf7-0bb57507d16e.jpg)
 
+### Diagramme de l’effort normal
 ![K_Sporthalle Buchholz_Solutions_Fig 4](https://user-images.githubusercontent.com/92794615/181195789-07f1b068-129c-410d-95e9-eabe8b39dd4f.jpg)
 
+### Réactions d’appuis
 ![K_Sporthalle Buchholz_Solutions_Fig 5](https://user-images.githubusercontent.com/92794615/181195800-fcb2fea0-004b-43d7-aee4-87080f064c32.jpg)
 
 ## Question 5
 
 Nous avons donc la répartition de charge de neige suivante,
 
+### Question 1
 ![K_Sporthalle Buchholz_Solutions_Fig 6](https://user-images.githubusercontent.com/92794615/181195868-e3b9a692-e623-4b26-b414-eb1e82ce120b.jpg)
 
 Nous savons que
@@ -58,12 +63,16 @@ Nous savons que
 et de l'exercice précédent,
 <img src="https://latex.codecogs.com/svg.latex? H_{A} = 0\ kN "/>
 
+### Diagramme des moments
 ![K_Sporthalle Buchholz_Solutions_Fig 7](https://user-images.githubusercontent.com/92794615/181195907-f2339e4e-cfee-4059-be5d-34449ba2467a.jpg)
 
+### Diagramme de l’effort tranchant
 ![K_Sporthalle Buchholz_Solutions_Fig 8](https://user-images.githubusercontent.com/92794615/181195925-25eea623-9695-4741-abc0-242c63a481f4.jpg)
 
+### Diagramme de l’effort normal
 ![K_Sporthalle Buchholz_Solutions_Fig 9](https://user-images.githubusercontent.com/92794615/181195955-4639789d-69f1-4d0d-b819-a437b0875055.jpg)
 
+### Réactions d’appuis
 ![K_Sporthalle Buchholz_Solutions_Fig 10](https://user-images.githubusercontent.com/92794615/181195964-32533ff7-2317-4fe5-a96f-938c64cc5b8d.jpg)
 
 ## Question 6
@@ -121,12 +130,16 @@ modèle de calcul avec inerties variables.
 Note: Ci-après les calculs de la question 4 en
 tenant compte des inerties variables.
 
+### Modèle à inerties variables
 ![K_Sporthalle Buchholz_Solutions_Fig 21](https://user-images.githubusercontent.com/92794615/181196017-b00cf3a5-9c6b-49d1-95d4-966bbd0683f8.jpg)
 
+### Diagramme des moments
 ![K_Sporthalle Buchholz_Solutions_Fig 22](https://user-images.githubusercontent.com/92794615/181196034-08e3b154-2095-4262-abd9-0cdd620b01f5.jpg)
 
+### Diagramme de l’effort tranchant
 ![K_Sporthalle Buchholz_Solutions_Fig 23](https://user-images.githubusercontent.com/92794615/181196056-a6492320-2d7f-4ca7-8a44-b16b5e448984.jpg)
 
+### Diagramme de l’effort normal
 ![K_Sporthalle Buchholz_Solutions_Fig 24](https://user-images.githubusercontent.com/92794615/181196077-70f5456f-ea46-4c7d-b534-2e4af76f3a92.jpg)
 
 Nous voyons dans la comparaison entre les résultats obtenus à la
