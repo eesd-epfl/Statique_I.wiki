@@ -59,7 +59,9 @@ extérieures.
 ### Efforts à droite du point d'application de la charge
 
 <img src="https://latex.codecogs.com/svg.latex? \sum_{}^{}F_{x,Q} = 0 = N \rightarrow N = 0\ kN "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? \sum_{}^{}M_{z,Q} = 0 = {- R}_{C,y}*9 + Q_{y}*0 + M \rightarrow M = 29.4*9 = 265\ kNm "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? \sum_{}^{}F_{y,Q} = 0 = R_{C,y} - Q_{y} + V \rightarrow V = - R_{C,y} + Q_{y} = - 29.4 + 45 = 15.6\ kN "/>
 
 ### Efforts au point D
@@ -81,7 +83,9 @@ extérieures.
 ### Efforts en bas du point E
 
 <img src="https://latex.codecogs.com/svg.latex? \sum_{}^{}F_{x,E} = 0 = V \rightarrow V = 0\ kN "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? \sum_{}^{}M_{z,E} = 0 = M \rightarrow M = 0\ kNm "/>
+<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? \sum_{}^{}F_{y,E} = 0 = R_{A,y} + N \rightarrow N = - R_{A,y} = - 29.2\ kN "/>
 
 ### Efforts en haut du point E
