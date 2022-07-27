@@ -22,4 +22,9 @@
 ### Conception des ponts
 * [Defining a static system](https://github.com/eesd-epfl/Statique_I/wiki/Defining-a-static-system)
 * [Longitudinal design](https://github.com/eesd-epfl/Statique_I/wiki/Longitudinal-design)
+* [Design of a cross-section](https://github.com/eesd-epfl/Statique_I/wiki/Design-of-a-cross-section)
+* [Optimisation of the geometry of a portal bridge](https://github.com/eesd-epfl/Statique_I/wiki/Optimisation-of-the-geometry-of-a-portal-bridge)
 ### Géotechnique
+* [Flat Foundation](https://github.com/eesd-epfl/Statique_I/wiki/Flat-Foundation)
+* [Dimensionnement d’une paroi rectangulaire et de sa foundation](https://github.com/eesd-epfl/Statique_I/wiki/Dimensionnement-d’une-paroi-rectangulaire-et-de-sa-foundation)
+* [Internal forces of a pile](https://github.com/eesd-epfl/Statique_I/wiki/Internal-forces-of-a-pile)
