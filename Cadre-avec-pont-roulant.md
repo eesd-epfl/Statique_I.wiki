@@ -152,16 +152,22 @@ extérieures.
 <br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? \sum_{}^{}F_{y,F} = 0 = {- R}_{B,y} + R_{D,y} + N \rightarrow N = R_{B,y} - R_{D,y} = 29.2 - 29.4 = - 0.2\ kN "/>
 ### Diagramme des moments (pont roulant)
+
 ![J_Cadre avec…_Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/181192825-149ef704-dc8a-4753-afb4-4461322da60a.jpg)
 ### Diagramme de l’effort tranchant (pont roulant)
+
 ![J_Cadre avec…_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/181192811-7e85d74f-554a-4f45-90b7-d65698809da4.jpg)
 ### Diagramme de l’effort normal (pont roulant)
+
 ![J_Cadre avec…_Solutions_Fig 3](https://user-images.githubusercontent.com/92794615/181192785-4b00cfc3-0299-4ba3-a799-07fe773d8991.jpg)
 ### Diagramme des moments (cadre)
+
 ![J_Cadre avec…_Solutions_Fig 4](https://user-images.githubusercontent.com/92794615/181192742-26be7510-8558-477a-9cb3-4eb1db0c4096.jpg)
 ### Diagramme de l’effort tranchant (cadre)
+
 ![J_Cadre avec…_Solutions_Fig 5](https://user-images.githubusercontent.com/92794615/181192725-a632173d-21f1-4ea6-b168-c05ce28fd0da.jpg)
 ### Diagramme de l’effort normal (cadre)
+
 ![J_Cadre avec…_Solutions_Fig 7](https://user-images.githubusercontent.com/92794615/181192711-a6c49902-0a5e-4286-9f94-27edb888dace.jpg)
 
 ## Question 4
