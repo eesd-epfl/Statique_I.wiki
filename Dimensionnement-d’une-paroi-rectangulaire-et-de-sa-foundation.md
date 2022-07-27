@@ -2,9 +2,7 @@
 
 The forces applied as follows. We can sum up the hydraulic pressure on either side to simplify the calculations. Once this is done, the forces are reduced to concentrated loads and the reactions can be computed using equilibrium.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.8\paperwidth]{Figures_Solutions/T_Dimensionnement d’une…_Solutions_Fig.1.jpg}}
-\end{figure}
+![T_Dimensionnement d’une…_Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/181265351-d5e89346-814b-4186-b42b-f9ee6af07a7f.jpg)
 
 Now using the differential equations for equilibrium, we know that:
 
@@ -12,17 +10,13 @@ Now using the differential equations for equilibrium, we know that:
 * The V diagram will be triangular when the hydraulic pressure is constant and will follow a parabola when the pressure is triangular
 * The M diagram will be a second order parabola when the shear force is triangular and a third order parabola when the shear force follows a second order parabola
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.8\paperwidth]{Figures_Solutions/T_Dimensionnement d’une…_Solutions_Fig.2.jpg}}
-\end{figure}
+![T_Dimensionnement d’une…_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/181265382-8fb62d42-3f19-4bc9-a4c4-5895225b21d8.jpg)
 
 ## Question 2
 
 To determine the defining load case, it is always a good idea to trace the line of influence. To draw the line of influence of the maximum moment, we introduce a rotation at the base of the wall. We instantly see that the defining load case is when one of the reservoirs is full and the other empty. We choose to fill reservoir 1 so we have $h_1 = 4 \;m$ and $h_2 = 0 \; m$.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.8\paperwidth]{Figures_Solutions/T_Dimensionnement d’une…_Solutions_Fig.3.jpg}}
-\end{figure}
+![T_Dimensionnement d’une…_Solutions_Fig 3](https://user-images.githubusercontent.com/92794615/181265405-db1f7dfb-4069-44ce-8490-76c85d0a8e36.jpg)
 
 The moment at the base of the wall for this load case is $M=\frac{40 \cdot 4}{2} \cdot 4 \cdot \frac{1}{3} = 107 \; kNm$.
 
