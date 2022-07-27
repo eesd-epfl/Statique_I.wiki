@@ -2,11 +2,11 @@
 
 * Nombre d’éléments: 3
 * Nombre d’équations d’équilibre par élément (dans un plan): 3
-* Nombre d’équations d’équilibre: $N = 3 \cdot 3 = 9$
+* Nombre d’équations d’équilibre: <img src="https://latex.codecogs.com/svg.latex? N = 3 \cdot 3 = 9 "/>
 * Nombre de réaction d’appuis: 3
 * Nombre de réactions aux nœuds: 6
-* Nombre d'inconnues statiques: $U = 3 + 6 = 9$
-* Système à N équations pour U inconnues, $U-N = 9-9=0$, le système est isostatique
+* Nombre d'inconnues statiques: <img src="https://latex.codecogs.com/svg.latex? U = 3 + 6 = 9 "/>
+* Système à N équations pour U inconnues, <img src="https://latex.codecogs.com/svg.latex? U-N = 9-9=0 "/>, le système est isostatique
 
 ![I_Cadre avec…_Solutions_Fig 1(1)](https://user-images.githubusercontent.com/92794615/181184934-682f25ca-e9c7-44f8-83fb-036cbfe1c29a.jpg)
 
@@ -14,26 +14,27 @@ Si l'on supprime le tirant nous avons:
 
 * Nombre d’éléments: 2
 * Nombre d’équations d’équilibre par élément (dans un plan): 3
-* Nombre d’équations d’équilibre: $N = 2 \cdot 3 = 6$
+* Nombre d’équations d’équilibre: <img src="https://latex.codecogs.com/svg.latex? N = 2 \cdot 3 = 6 "/>
 * Nombre de réaction d’appuis: 3
 * Nombre de réactions aux nœuds: 2
-* Nombre d'inconnues statiques: $U = 3 + 2 = 5$
-* Système à N équations pour U inconnues, $U-N = 5-6=0$, la structure est instable
+* Nombre d'inconnues statiques: <img src="https://latex.codecogs.com/svg.latex? U = 3 + 2 = 5 "/>
+* Système à N équations pour U inconnues, <img src="https://latex.codecogs.com/svg.latex? U-N = 5-6=0 "/>, la structure est instable
 
 ## Question 2
 
 La répartition de la charge étant symétrique et parallèle à l’axe vertical nous pouvons dire:
-
-\[R_{Ay} = R_{By} = q_{neige} \cdot \frac{L}{2} = 2 \cdot \frac{17}{2} = 17 \; kN\]
-\[R_{Ax} = R_{Bx} = 0\]
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? R_{Ay} = R_{By} = q_{neige} \cdot \frac{L}{2} = 2 \cdot \frac{17}{2} = 17 \; kN "/>
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? R_{Ax} = R_{Bx} = 0 "/>
 
 ## Question 3
 
-Il est dans un premier temps nécessaire de rabattre la charge sur les pans de la ferme. L’angle entre la poutre principale de la ferme et le tirant $\alpha=arctan \left(\frac{2.5}{17/2}\right)$.
+Il est dans un premier temps nécessaire de rabattre la charge sur les pans de la ferme. L’angle entre la poutre principale de la ferme et le tirant <img src="https://latex.codecogs.com/svg.latex? \alpha=arctan \left(\frac{2.5}{17/2}\right) "/>.
 
 ![I_Cadre avec…_Solutions_Fig 2(1)](https://user-images.githubusercontent.com/92794615/181185012-1f1359d0-6216-4a0c-a8dc-53d5a3c2344c.jpg)
 
-La charge de neige rabattue est alors $q_{neight,1} = 2 \cdot cos(\alpha) = 1.92 \; kN/m$.
+La charge de neige rabattue est alors <img src="https://latex.codecogs.com/svg.latex? q_{neight,1} = 2 \cdot cos(\alpha) = 1.92 \; kN/m "/>.
 
 On découpe ensuite la structure en deux parties et on pose nos équations d’équilibre. De plus nous savons que le tirant ne peut reprendre qu’un effort de traction ce qui réduit le nombre d’inconnues.
 
@@ -42,16 +43,22 @@ On découpe ensuite la structure en deux parties et on pose nos équations d’�
 ### Forces de liaison
 
 Sur la partie de droite:
-\[\sum F_x = 0 = F_{x,sup} = F_{x,inf}\]
-\[\sum F_y = 0 = F_{y,sup} + R_{B,y} - q_{neige} \cdot \frac{17}{2}\]
-\[F_{y, sup} = -R_{B,y} + q_{neige} \cdot \frac{17}{2} = -17+2\cdot\frac{17}{2} = 0 \;kN\]
-\[\sum M_{sommet} = 0 = R_{By} \cdot \frac{17}{2} - q_{neige}\cdot \frac{(17/2)^2}{2} + F_{x,inf} \cdot 2.5\]
-\[F_{x,inf} = -28.9 \; kN\]
-\[F_{x,sup} = -F_{x,inf} = 28.9 \; kN\]
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? \sum F_x = 0 = F_{x,sup} = F_{x,inf} "/>
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? \sum F_y = 0 = F_{y,sup} + R_{B,y} - q_{neige} \cdot \frac{17}{2} "/>
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? F_{y, sup} = -R_{B,y} + q_{neige} \cdot \frac{17}{2} = -17+2\cdot\frac{17}{2} = 0 \;kN "/>
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? \sum M_{sommet} = 0 = R_{By} \cdot \frac{17}{2} - q_{neige}\cdot \frac{(17/2)^2}{2} + F_{x,inf} \cdot 2.5 "/>
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? F_{x,inf} = -28.9 \; kN "/>
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? F_{x,sup} = -F_{x,inf} = 28.9 \; kN "/>
 
 ### Efforts dans le tirant
 
-Nous pouvons déjà conclure que, aucune charge n'étant appliquée sur le câble, l’effort de traction sera constant sur toute la longueur et donc $N = 28.9 \; kN$.
+Nous pouvons déjà conclure que, aucune charge n'étant appliquée sur le câble, l’effort de traction sera constant sur toute la longueur et donc <img src="https://latex.codecogs.com/svg.latex? N = 28.9 \; kN "/>.
 
 ### Efforts dans la poutre principale
 
@@ -61,36 +68,44 @@ Nous avons alors système suivant.
 
 Afin de déterminer les efforts dans la poutre principale, nous devons décomposer les forces perpendiculairement et parallèlement au système d'axes local de la poutre:
 
-* $q_{neige,1,perp} = 1.92 \cdot cos(\alpha) = 1.84 \; kN/m$
-* $q_{neige,1,para} = 1.92 \cdot sin(\alpha) = 0.541 \; kN/m$
+* <img src="https://latex.codecogs.com/svg.latex? q_{neige,1,perp} = 1.92 \cdot cos(\alpha) = 1.84 \; kN/m "/>
+* <img src="https://latex.codecogs.com/svg.latex? q_{neige,1,para} = 1.92 \cdot sin(\alpha) = 0.541 \; kN/m "/>
 
 ![I_Cadre avec…_Solutions_Fig 7](https://user-images.githubusercontent.com/92794615/181185111-4489bef7-edc7-4b1b-8ec0-0695032dfe8f.jpg)
 
-L'effort normal au sommet est alors égal à la composante parallèle à l'élément de $F_{x,sup}$ soit 
-\[N = -F_{x,sup} \cdot cos(\alpha) = -27.7 \; kN\]
-
-L'effort tranchant au sommet est alors égal à la composante perpendiculaire à l'élément de $F_{x,sup}$ soit 
-\[V = F_{x,sup} \cdot sin(\alpha)= 8.15 \; kN\]
-
+L'effort normal au sommet est alors égal à la composante parallèle à l'élément de <img src="https://latex.codecogs.com/svg.latex? F_{x,sup} "/> soit 
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? N = -F_{x,sup} \cdot cos(\alpha) = -27.7 \; kN "/>
+<br/><br/>
+L'effort tranchant au sommet est alors égal à la composante perpendiculaire à l'élément de <img src="https://latex.codecogs.com/svg.latex? F_{x,sup} "/> soit 
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? V = F_{x,sup} \cdot sin(\alpha)= 8.15 \; kN "/>
+<br/><br/>
 Le moment au sommet est nul car il y a une rotule.
 
 A mi travée, l'effort normal est 
-\[N = -F_{x,sup} \cdot cos(\alpha) - q_{neige,1,para} \cdot \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} = -30.1 \; kN\]
-
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? N = -F_{x,sup} \cdot cos(\alpha) - q_{neige,1,para} \cdot \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} = -30.1 \; kN "/>
+<br/><br/>
 A mi travée, l'effort tranchant est 
-\[V = F_{x,sup} \cdot sin(\alpha) - q_{neige,1,perp} \cdot \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} = 0 \; kN\]
-
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? V = F_{x,sup} \cdot sin(\alpha) - q_{neige,1,perp} \cdot \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} = 0 \; kN "/>
+<br/><br/>
 A mi travée, le moment est 
-\[M = -F_{x,sup} \cdot sin(\alpha) \cdot \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} + q_{neige,1,perp} \cdpt \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} \cdot \frac{1}{2} = -18.1 \; kNm\]
-
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? M = -F_{x,sup} \cdot sin(\alpha) \cdot \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} + q_{neige,1,perp} \cdpt \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} \cdot \frac{1}{2} = -18.1 \; kNm "/>
+<br/><br/>
 A l'angle, l'effort normal est 
-\[N = -F_{x,sup} \cdot cos(\alpha) - q_{nege,1,para} \cdot \frac{17/2}{cos(\alpha)} = -32.5 \; kN\]
-
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? N = -F_{x,sup} \cdot cos(\alpha) - q_{nege,1,para} \cdot \frac{17/2}{cos(\alpha)} = -32.5 \; kN "/>
+<br/><br/>
 A l'angle, l'effort tranchant est 
-\[V = F_{x,sup} \cdot sin(\alpha) - q_{neige,1,perp} \cdot \frac{17/2}{cos(\alpha)} = -8.15 \; kN\]
-
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? V = F_{x,sup} \cdot sin(\alpha) - q_{neige,1,perp} \cdot \frac{17/2}{cos(\alpha)} = -8.15 \; kN "/>
+<br/><br/>
 A l'angle, le moment est 
-\[M = -F_{x,sup} \cdot sin(\alpha) \frac{17/2}{cos(\alpha)} + q_{neige,1,perp} \cdot \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} = 0 \; kNm\]
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? M = -F_{x,sup} \cdot sin(\alpha) \frac{17/2}{cos(\alpha)} + q_{neige,1,perp} \cdot \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} = 0 \; kNm "/>
 
 ![I_Cadre avec…_Solutions_Fig 8](https://user-images.githubusercontent.com/92794615/181185137-8148a15c-d9ca-495a-87ad-47fed0b10eb6.jpg)
 
@@ -106,11 +121,11 @@ La force dans le tirant est relativement grande en comparaison des autres effort
 
 * Nombre d’éléments: 3
 * Nombre d’équations d’équilibre par élément (dans un plan): 3
-* Nombre d’équations d’équilibre: $N = 3 \cdot 3 = 9$
+* Nombre d’équations d’équilibre: <img src="https://latex.codecogs.com/svg.latex? N = 3 \cdot 3 = 9 "/>
 * Nombre de réaction d’appuis: 4
 * Nombre de réactions aux nœuds: 6
-* Nombre d'inconnues statiques: $U = 4 + 6 = 10$
-* Système à N équations pour U inconnues, $U-N = 10-9=1$, le système est hyperstatique de degré 1.
+* Nombre d'inconnues statiques: <img src="https://latex.codecogs.com/svg.latex? U = 4 + 6 = 10 "/>
+* Système à N équations pour U inconnues, <img src="https://latex.codecogs.com/svg.latex? U-N = 10-9=1 "/>, le système est hyperstatique de degré 1.
 
 ## Question 6
 
@@ -118,15 +133,18 @@ La force dans le tirant est relativement grande en comparaison des autres effort
 
 Pour calculer l’effort dans le tirant on isole le nœud ou s’applique la charge. 
 
-* $Q_{spots} = 100 \; kg = 1 \; kN$
-* Angle entre le câble et l'horizontale: $\beta = arctan \left(\frac{0.05}{17/2}\right) = 0.337^{\circ} $
+* <img src="https://latex.codecogs.com/svg.latex? Q_{spots} = 100 \; kg = 1 \; kN "/>
+* Angle entre le câble et l'horizontale: <img src="https://latex.codecogs.com/svg.latex? \beta = arctan \left(\frac{0.05}{17/2}\right) = 0.337^{\circ} "/>
 
-La charge $Q_{spots}$ est reprise par les composantes verticales des forces de traction dans le câble. Le système étant symétrique nous pouvons en déduire que la force de traction à droite est égale à la force de traction à gauche dans le câble. Ainsi si $T$ est la force de traction dans le câble, $T_x$ sa composante horizontale et T$_y$ sa composante verticale, nous avons:
-
-\[\sum F_y = 0 = -2 \cdot T_y + Q_{spots}\]
-\[T_y = \frac{Q_{spots}}{2} = 0.5 \; kN\]
-\[T = \frac{T_y}{sin(\beta)} = 85 \; kN\]
-\[T_x = T \cdot cos(\beta) = 85 \; kN\]
+La charge <img src="https://latex.codecogs.com/svg.latex? Q_{spots} "/> est reprise par les composantes verticales des forces de traction dans le câble. Le système étant symétrique nous pouvons en déduire que la force de traction à droite est égale à la force de traction à gauche dans le câble. Ainsi si T est la force de traction dans le câble, <img src="https://latex.codecogs.com/svg.latex? T_x "/> sa composante horizontale et <img src="https://latex.codecogs.com/svg.latex? T_y "/> sa composante verticale, nous avons:
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? \sum F_y = 0 = -2 \cdot T_y + Q_{spots} "/>
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? T_y = \frac{Q_{spots}}{2} = 0.5 \; kN "/>
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? T = \frac{T_y}{sin(\beta)} = 85 \; kN "/>
+<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? T_x = T \cdot cos(\beta) = 85 \; kN "/>
 
 ## Question 7
 
