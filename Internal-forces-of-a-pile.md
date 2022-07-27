@@ -14,7 +14,7 @@ we find:
 * Equilibrium of forces along x:<br/><br/>
      <img src="https://latex.codecogs.com/svg.latex? H - 8 \cdot 10 - 30 + 2 \cdot 20 - 10 = 0 "/>
      we find: <img src="https://latex.codecogs.com/svg.latex? H=80 \; kN "/>
-* Equilibrium of forces along y:<br/><br/>    
+* Equilibrium of forces along y:
      <img src="https://latex.codecogs.com/svg.latex? F+3 \cdot (10 + 20) +50 = 0 "/>
      we find: <img src="https://latex.codecogs.com/svg.latex? F= 140 \;kN "/>
 
