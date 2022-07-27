@@ -2,9 +2,7 @@
 
 To check if the structure is isostatic, we first verify that it is not a mechanism. As this is not the case, we can dislocate the structure at the supports and hinges and externalise the reactions. We obtain the following:
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.8\paperwidth]{Figures_Solutions/R_Optimisation of…_Solutions_Fig.1.jpg}}
-\end{figure}
+![R_Optimisation of…_Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/181264947-b424f24f-233c-4538-8709-93fc0522d3f8.jpg)
 
 The number of unknowns is $9$ and the number of equations $3\cdot 3=9$. The structure is isostatic.
 
@@ -30,6 +28,4 @@ We draw the lines of influence by placing a simple cut which corresponds to the 
 
 We place the uniformly distributed loads where they are unfavourable and the concentrated loads near the maximum.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.8\paperwidth]{Figures_Solutions/R_Optimisation of…_Solutions_Fig.2.jpg}}
-\end{figure}
+![R_Optimisation of…_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/181265007-f066cefb-de10-493a-956b-19e2244d310d.jpg)
