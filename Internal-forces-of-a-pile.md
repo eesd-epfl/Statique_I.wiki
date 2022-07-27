@@ -16,10 +16,6 @@ We first calculate F, H and M by using the equilibrium equations:
 
 To calculate the moment and shear diagrams, the easiest is to use the principle of superposition. For the six loads applied to the pile, we calculate the moment and the shear diagram and then we sum all of them up. The normal force diagram is linear as the distributed load is uniformly distributed and we know the extremity values: $50 \; kN$ at the bottom, $140 \; kN$ at the top.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.8\paperwidth]{Figures_Solutions/U_Internal forces…_Solutions_Fig.1.jpg}}
-\end{figure}
+![U_Internal forces…_Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/181265494-ecf685f8-b92e-4cc3-ac19-4dcf8bc8d9ed.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.8\paperwidth]{Figures_Solutions/U_Internal forces…_Solutions_Fig.2.jpg}}
-\end{figure}
+![U_Internal forces…_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/181265510-1c7e5cac-e09f-4b60-a564-826e0c611862.jpg)
