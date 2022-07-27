@@ -1,4 +1,4 @@
-\subsubsection*{One dimensional case}
+## One dimensional case
 
 The maximum eccentricity of P without uplifting of the foundation is obtained for the following soil pressure distribution:
 
@@ -8,7 +8,7 @@ The maximum eccentricity of P without uplifting of the foundation is obtained fo
 
 Thus, $x_{P,max} = \frac{a}{2} - \frac{a}{3} = \frac{a}{6}$ and the condition of no uplift is fulfilled when $x_P \in \left[ -\frac{a}{6}, \frac{a}{6}\right]$.
 
-\subsubsection*{Two dimensional case}
+## Two dimensional case
 
 The eccentric axial load is statically equivalent to a centred axial force and two bending moments.
 
