@@ -5,18 +5,23 @@ We first calculate F, H and M by using the equilibrium equations:
 * Equilibrium of moments around the top of the pile (we take forces from top to bottom):
 <br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? M-8\cdot 10\cdot \frac{10}{2} - 30 \cdot 10 + 2 \cdot 20 \cdot \left(10 + \frac{20}{2}\right) - 1 \cdot (10+20) = 0 "/>
+<br/><br/>
 we find:
 <br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? M=-200 \; kNm "/>
+<br/><br/>
 * Equilibrium of forces along x:
 <br/><br/>    
 <img src="https://latex.codecogs.com/svg.latex? H - 8 \cdot 10 - 30 + 2 \cdot 20 - 10 = 0 "/>
+<br/><br/>
 we find:
 <br/><br/>    
 <img src="https://latex.codecogs.com/svg.latex? H=80 \; kN "/>
+<br/><br/>
 * Equilibrium of forces along y:
 <br/><br/>    
 <img src="https://latex.codecogs.com/svg.latex? F+3 \cdot (10 + 20) +50 = 0 "/>
+<br/><br/>
 we find:
 <br/><br/>    
 <img src="https://latex.codecogs.com/svg.latex? F= 140 \;kN "/>
