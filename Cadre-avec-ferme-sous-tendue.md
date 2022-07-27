@@ -8,9 +8,7 @@
 * Nombre d'inconnues statiques: $U = 3 + 6 = 9$
 * Système à N équations pour U inconnues, $U-N = 9-9=0$, le système est isostatique
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.1.pdf}}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.1(1).pdf](https://github.com/eesd-epfl/Statique_I/files/9195909/I_Cadre.avec._Solutions_Fig.1.1.pdf)
 
 Si l'on supprime le tirant nous avons:
 
@@ -31,19 +29,15 @@ La répartition de la charge étant symétrique et parallèle à l’axe vertica
 
 ## Question 3
 
-Il est dans un premier temps nécessaire de rabattre la charge sur les pans de la ferme. L’angle entre la poutre principale de la ferme et le tirant $\alpha=arctan \left(\frac{2.5}{17/2}\right)$.\\
+Il est dans un premier temps nécessaire de rabattre la charge sur les pans de la ferme. L’angle entre la poutre principale de la ferme et le tirant $\alpha=arctan \left(\frac{2.5}{17/2}\right)$.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.2.pdf}}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.2(1).pdf](https://github.com/eesd-epfl/Statique_I/files/9195913/I_Cadre.avec._Solutions_Fig.2.1.pdf)
 
 La charge de neige rabattue est alors $q_{neight,1} = 2 \cdot cos(\alpha) = 1.92 \; kN/m$.
 
-On découpe ensuite la structure en deux parties et on pose nos équations d’équilibre. De plus nous savons que le tirant ne peut reprendre qu’un effort de traction ce qui réduit le nombre d’inconnues.\\
+On découpe ensuite la structure en deux parties et on pose nos équations d’équilibre. De plus nous savons que le tirant ne peut reprendre qu’un effort de traction ce qui réduit le nombre d’inconnues.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.3.pdf}}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.3(1).pdf](https://github.com/eesd-epfl/Statique_I/files/9195918/I_Cadre.avec._Solutions_Fig.3.1.pdf)
 
 ### Forces de liaison
 
@@ -63,19 +57,14 @@ Nous pouvons déjà conclure que, aucune charge n'étant appliquée sur le câbl
 
 Nous avons alors système suivant.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.4.pdf}}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.4(1).pdf](https://github.com/eesd-epfl/Statique_I/files/9195921/I_Cadre.avec._Solutions_Fig.4.1.pdf)
 
 Afin de déterminer les efforts dans la poutre principale, nous devons décomposer les forces perpendiculairement et parallèlement au système d'axes local de la poutre:
 
 * $q_{neige,1,perp} = 1.92 \cdot cos(\alpha) = 1.84 \; kN/m$
 * $q_{neige,1,para} = 1.92 \cdot sin(\alpha) = 0.541 \; kN/m$
 
-
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.7.pdf}}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.7.pdf](https://github.com/eesd-epfl/Statique_I/files/9195924/I_Cadre.avec._Solutions_Fig.7.pdf)
 
 L'effort normal au sommet est alors égal à la composante parallèle à l'élément de $F_{x,sup}$ soit 
 \[N = -F_{x,sup} \cdot cos(\alpha) = -27.7 \; kN\]
@@ -103,20 +92,11 @@ A l'angle, l'effort tranchant est
 A l'angle, le moment est 
 \[M = -F_{x,sup} \cdot sin(\alpha) \frac{17/2}{cos(\alpha)} + q_{neige,1,perp} \cdot \frac{17/2}{cos(\alpha)}\cdot \frac{1}{2} = 0 \; kNm\]
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.8.pdf}}\\[1mm]
-  \centering {Diagramme des moments}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.8.pdf](https://github.com/eesd-epfl/Statique_I/files/9195926/I_Cadre.avec._Solutions_Fig.8.pdf)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.9.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort tranchant}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.9.pdf](https://github.com/eesd-epfl/Statique_I/files/9195927/I_Cadre.avec._Solutions_Fig.9.pdf)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.10.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort normal}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.10.pdf](https://github.com/eesd-epfl/Statique_I/files/9195929/I_Cadre.avec._Solutions_Fig.10.pdf)
 
 ## Question 4
 
@@ -134,9 +114,7 @@ La force dans le tirant est relativement grande en comparaison des autres effort
 
 ## Question 6
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.11.pdf}}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.11.pdf](https://github.com/eesd-epfl/Statique_I/files/9195931/I_Cadre.avec._Solutions_Fig.11.pdf)
 
 Pour calculer l’effort dans le tirant on isole le nœud ou s’applique la charge. 
 
@@ -156,13 +134,9 @@ La charge $Q_{spots}$ est reprise par les composantes verticales des forces de t
 Le cas présenté dans cet exemple est un cas particulier de la statique. En effet les barres considérées dans la plupart des cas ont un comportement dit « linéaire ». Celles-ci peuvent en effet être soumises à des efforts en traction identiques aux efforts de compression ainsi qu’à des moments. Cependant les câbles sont des cas particuliers puisqu’ils ne peuvent pas reprendre d’efforts de compression ni de moments (ou alors négligeables). Il est dit qu’ils ont un comportement « non-linéaire ». Ainsi tant que les charges qui sont appliquées sur le cadre créent un effort de traction dans le câble, le calcul est « linéaire ». Si les charges appliquées sur le cadre engendrent une « compression » du câble, celui-ci ne pouvant pas reprendre cet effort on observe une déformation de la structure. Celle-ci peut se déformer jusqu’à effondrement ou rester en état d’équilibre intermédiaire mais pour vérifier cela il convient d’effectuer ce que l’on appelle un calcul « non-linéaire » qui est itératif.
 Ainsi, l’exemple présenté est similaire à une nième étape du calcul itératif non-linéaire, la première étant un calcul avec un câble non déformé. 
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.12.pdf}}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.12.pdf](https://github.com/eesd-epfl/Statique_I/files/9195934/I_Cadre.avec._Solutions_Fig.12.pdf)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.6\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.13.pdf}}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.13.pdf](https://github.com/eesd-epfl/Statique_I/files/9195936/I_Cadre.avec._Solutions_Fig.13.pdf)
 
 Cela revient au même que de comprimer le câble depuis l’extérieur. La « non-linéarité » du câble va permettre des déformations très importantes. Nous pouvons d’ailleurs vérifier ce phénomène de la même manière que pour la question 1 ; le système devient en effet un mécanisme lorsque le câble est « comprimé » ($U-N= 5-6=-1$) et il est alors nécessaire que la structure soit appuyée sur deux appuis fixes pour être isostatique.
 
@@ -170,20 +144,11 @@ Cela revient au même que de comprimer le câble depuis l’extérieur. La « no
 
 Le système expliqué à la question précédente montre que celui-ci est isostatique car l’on remplace le câble par des forces appliquées connues sur le cadre.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.14.pdf}}\\[1mm]
-  \centering {Diagramme des moments}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.14.pdf](https://github.com/eesd-epfl/Statique_I/files/9195937/I_Cadre.avec._Solutions_Fig.14.pdf)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.16.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort tranchant}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.16.pdf](https://github.com/eesd-epfl/Statique_I/files/9195941/I_Cadre.avec._Solutions_Fig.16.pdf)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.15.pdf}}\\[1mm]
-  \centering {Diagramme de l'effort normal}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.15.pdf](https://github.com/eesd-epfl/Statique_I/files/9195942/I_Cadre.avec._Solutions_Fig.15.pdf)
 
 ## Question 9
 
@@ -197,6 +162,4 @@ Note :
 * Dans cette situation, en réalité le système va s’adapter (et peut être se rompre) par l’augmentation de la flèche du câble. Il faut effectuer un calcul itératif non-linéaire
 * Cela explique pourquoi, souvent, ce genre de système contient des « suspentes » pour soutenir le câble ou tirant et retransmettre les charges verticalement et non horizontalement
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/I_Cadre avec…_Solutions_Fig.17.pdf}}
-\end{figure}
+[I_Cadre avec…_Solutions_Fig.17.pdf](https://github.com/eesd-epfl/Statique_I/files/9195945/I_Cadre.avec._Solutions_Fig.17.pdf)
