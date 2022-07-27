@@ -4,67 +4,43 @@ If we look closely at this structure, we can see that the beam and the two colum
 
 First for the beam we obtain the following diagrams:
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.7\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.1.jpg}}
-\end{figure}
+![L_1](https://user-images.githubusercontent.com/92794615/181259340-887b9752-ec4c-4618-893c-bdb5a0775ea1.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.7\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.3.jpg}}
-\end{figure}
+![L_3](https://user-images.githubusercontent.com/92794615/181259377-42da9cfb-e39c-47d8-b6e5-7c45f71acd0b.jpg)
 
 Then for the left-hand column:
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.4\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.2.jpg}}
-\end{figure}
+![L_2](https://user-images.githubusercontent.com/92794615/181259409-744a1d6b-2283-4a5c-92ec-004889a9a0ba.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.7\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.4.jpg}}
-\end{figure}
+![L_4](https://user-images.githubusercontent.com/92794615/181259465-5e1af1c4-02a9-4e68-b304-4a0988b4173d.jpg)
 
 For the right-hand beam:
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.6\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.5.jpg}}
-\end{figure}
+![L_5](https://user-images.githubusercontent.com/92794615/181259506-cf443ee6-bf25-4be4-bc5f-d280f7c7ec2c.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.7\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.14.jpg}}
-\end{figure}
+![L_14](https://user-images.githubusercontent.com/92794615/181259542-1dd3ade3-0c8e-41b2-a633-811246e7a083.jpg)
 
 Finally, we can sum up the bending moment and shear force diagrams. The normal force diagram is obtained by using the shear diagram. For each node — starting from the hinges and going down — we can use equilibrium of vertical forces. This gives us the normal force diagram in the columns. Using equilibrium of horizontal forces around the left-hand corner of the frame will give us the normal force inside the beam which is transmitted to the support at the right-hand corner of the frame.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.7\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.6.jpg}}
-\end{figure}
+![L_6](https://user-images.githubusercontent.com/92794615/181259570-f0ac9328-a454-4b3d-9d7d-d490169245a8.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.7\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.7.jpg}}
-\end{figure}
+![L_7](https://user-images.githubusercontent.com/92794615/181259578-15566241-d485-48d0-aced-cbac7ee130db.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.7\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.8.jpg}}
-\end{figure}
+![L_8](https://user-images.githubusercontent.com/92794615/181259594-8de38230-7169-4afa-aadf-8d4b8b14b253.jpg)
 
 ## Question 2
 
 The deformed shape is obtained from the moment diagram. At the hinges, the right angle should not be conserved.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.7\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.12.jpg}}
-\end{figure}
+![L_12](https://user-images.githubusercontent.com/92794615/181259634-c9c03fb3-51de-48e1-bac9-4a52d00786dd.jpg)
 
 ## Question 3
 
 If we remove the two hinges, we know that the frame will deform differently. We begin by drawing the deformed shape instinctively. The main difference is that the right angle will be conserved at the corners of the frame. This has an effect on the curvature and therefore on the moment diagram. We can consider that the shape of the moment diagram does not change but the values at the corners of the frame are not forced to 0. Using that, we can modify the moment diagram obtained previously and adapt it so it produces the deformed shape of the hyperstatic frame. 
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.7\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.13.jpg}}
-\end{figure}
+![L_13](https://user-images.githubusercontent.com/92794615/181259668-3846283e-14c3-44b1-89dc-ac3376c91113.jpg)
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.7\paperwidth]{Figures_Solutions/L_Static analysis…_Solutions_Fig.10.jpg}}
-\end{figure}
+![L_10](https://user-images.githubusercontent.com/92794615/181259688-2b75182f-f138-47c2-9bca-9cc49e296269.jpg)
 
 ## Question 4
 
