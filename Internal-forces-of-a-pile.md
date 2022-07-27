@@ -13,10 +13,10 @@ we find:
 
 * Equilibrium of forces along x:<br/><br/>
      <img src="https://latex.codecogs.com/svg.latex? H - 8 \cdot 10 - 30 + 2 \cdot 20 - 10 = 0 "/><br/><br/>
-     we find: <img src="https://latex.codecogs.com/svg.latex? H=80 \; kN "/>
+     we find: <img src="https://latex.codecogs.com/svg.latex? H=80 \; kN "/><br/><br/>
 * Equilibrium of forces along y:<br/><br/>
      <img src="https://latex.codecogs.com/svg.latex? F+3 \cdot (10 + 20) +50 = 0 "/><br/><br/>
-     we find: <img src="https://latex.codecogs.com/svg.latex? F= 140 \;kN "/>
+     we find: <img src="https://latex.codecogs.com/svg.latex? F= 140 \;kN "/><br/><br/>
 
 To calculate the moment and shear diagrams, the easiest is to use the principle of superposition. For the six loads applied to the pile, we calculate the moment and the shear diagram and then we sum all of them up. The normal force diagram is linear as the distributed load is uniformly distributed and we know the extremity values: 50 kN at the bottom, 140 kN at the top.
 
