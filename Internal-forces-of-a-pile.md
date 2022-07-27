@@ -1,6 +1,3 @@
-
-<img src="https://latex.codecogs.com/svg.latex? ccc "/>
-
 We first calculate F, H and M by using the equilibrium equations:
 * Equilibrium of moments around the top of the pile (we take forces from top to bottom):<br/><br/>
      <img src="https://latex.codecogs.com/svg.latex? M-8\cdot 10\cdot \frac{10}{2} - 30 \cdot 10 + 2 \cdot 20 \cdot \left(10 + \frac{20}{2}\right) - 1 \cdot (10+20) = 0 "/><br/><br/>
