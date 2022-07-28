@@ -43,7 +43,8 @@ To calculate the design mid-span moment, the loads we place on the beam are: the
 We first calculate the reaction forces:<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? R=\frac{10.8\cdot 9 + 8.1 \cdot 3 + 135 \cdot 2}{2} = 196 \; kN "/><br/><br/>
 We can then calculate the mid-span moment by making a section at mid-span and using equilibrium of one of the fragments:<br/><br/>
-<img src="https://latex.codecogs.com/svg.latex? M = -10.8 \cdot \frac{\left(2.4+0.6+3/2\right)^2}{2} + 196 \cdot \left(0.6 + 3/2\right)- 8.1 \cdot \frac{\left(3/2\right)^2}{2} - 135 \cdot 2/2 = 158 \; kNm "/>
+<img src="https://latex.codecogs.com/svg.latex? M = -10.8 \cdot \frac{\left(2.4+0.6+3/2\right)^2}{2} + 196 \cdot \left(0.6 + 3/2\right)- 8.1 \cdot \frac{\left(3/2\right)^2}{2} - 135 \cdot 2/2 = 158 \; kNm "/><br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? M = 158 \; kNm "/>
 
 ## Question 5
 
