@@ -33,7 +33,7 @@ Instantly, we see that the bridge is two times hyperstatic.
 
 We can see that the bridge is held laterally at the left-hand abutment and left free to expand at the right-hand one. The support of the deck at the level of the mast is usually a sliding support. The cables cannot withstand any other forces than traction so we can model them as bars (hinged at both extremities). The five cables at the left-end extremity of the bridge are called "retaining stays" as their function is to hold the tip of the mast. They are anchored directly in the abutment and do not support the deck.
 
-![Uploading O_Static systems…_Solutions_Fig.2.jpg…]()
+![O_Static systems…_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/181445351-03e7fbcf-1488-4ad2-8ca4-c9d074708432.jpg)
 
 The structure is dislocated and the number of reactions counted. Here we simplified the system and considered the deck was directly connected to the mast without taking the cables into account. We obtain 25 unknowns and 6 equations, meaning that the bridge is 19 times hyperstatic.
 
