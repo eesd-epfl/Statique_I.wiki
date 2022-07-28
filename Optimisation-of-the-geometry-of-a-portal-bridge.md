@@ -8,7 +8,7 @@ The number of unknowns is 9 and the number of equations <img src="https://latex.
 
 ## Question 2
 
-To determine the value of a, we express the moments for a uniformly distributed load $q$ at points A and B in function of a and solve the equation so they are equal.
+To determine the value of a, we express the moments for a uniformly distributed load q at points A and B in function of a and solve the equation so they are equal.
 
 The middle section can be seen as a simple beam. Therefore, the moment at mid-span is: 
 <img src="https://latex.codecogs.com/svg.latex? M_A = \frac{q\cdot(20-2\cdot a)^2}{8} "/>
