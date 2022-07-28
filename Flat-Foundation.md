@@ -21,7 +21,8 @@ The soil pressure resulting from each of the 3 forces (P, <img src="https://late
 * <img src="https://latex.codecogs.com/svg.latex? M_y = \frac{1}{2} \cdot \sigma_{M_y} \cdot \frac{a}{2} \cdot b \cdot \frac{2 \cdot a}{3} = \frac{1}{6} \cdot \sigma_{M_y} \cdot a^2 \cdot b "/>, therefore, <img src="https://latex.codecogs.com/svg.latex? \sigma_{M_y} = \frac{6 \cdot M_y}{a^2 \cdot b} "/>
 
 For <img src="https://latex.codecogs.com/svg.latex? x_P>0 "/> and <img src="https://latex.codecogs.com/svg.latex? y_P>0 "/>, the first corner to uplift would be corner A. The contact stress at this point is:<br/><br/>
-<img src="https://latex.codecogs.com/svg.latex? \sigma_A = -\sigma_P + \sigma_{M_x} - \sigma_{M_y} = \frac{P}{a\cdot b} + \frac{6 \cdot M_x}{b^2 \cdot a} + \frac{6 \cdot M_y}{a^2 \cdot b} = -\frac{P}{a \cdot b} + \frac{6 \cdot P \cdot y_P}{b^2 \cdot a} + \frac{6 \cdot P \cdot x_P}{a^2 \cdot b} "/><br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? \sigma_A = -\sigma_P + \sigma_{M_x} - \sigma_{M_y} = \frac{P}{a\cdot b} + \frac{6 \cdot M_x}{b^2 \cdot a} + \frac{6 \cdot M_y}{a^2 \cdot b}"/><br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? \sigma_A = -\frac{P}{a \cdot b} + \frac{6 \cdot P \cdot y_P}{b^2 \cdot a} + \frac{6 \cdot P \cdot x_P}{a^2 \cdot b} "/><br/><br/>
 
 The maximum eccentricity for which the foundation just does not lift up is reached when $\sigma_A=0$, that is to say when:<br/><br/>
 <img src="https://latex.codecogs.com/svg.latex? -\frac{P}{a \cdot b} + \frac{6 \cdot P \cdot y_P}{b^2 \cdot a} + \frac{6 \cdot P \cdot x_P}{a^2 \cdot b} = 0 "/><br/><br/>
