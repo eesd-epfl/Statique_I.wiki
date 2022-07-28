@@ -4,19 +4,19 @@ To check if the structure is isostatic, we first verify that it is not a mechani
 
 ![R_Optimisation of…_Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/181264947-b424f24f-233c-4538-8709-93fc0522d3f8.jpg)
 
-The number of unknowns is $9$ and the number of equations $3\cdot 3=9$. The structure is isostatic.
+The number of unknowns is 9 and the number of equations <img src="https://latex.codecogs.com/svg.latex? 3\cdot 3=9 "/>. The structure is isostatic.
 
 ## Question 2
 
-To determine the value of $a$, we express the moments for a uniformly distributed load $q$ at points A and B in function of $a$ and solve the equation so they are equal.\\
+To determine the value of a, we express the moments for a uniformly distributed load $q$ at points A and B in function of a and solve the equation so they are equal.
 
 The middle section can be seen as a simple beam. Therefore, the moment at mid-span is: 
-\[M_A = \frac{q\cdot(20-2\cdot a)^2}{8}\]
+<img src="https://latex.codecogs.com/svg.latex? M_A = \frac{q\cdot(20-2\cdot a)^2}{8} "/>
 
-The moment at B is created by the reaction of the simple beam and the uniformly distributed load between B and the hinge:
-\[M_B = \frac{q\cdot(20-2\cdot a)}{2} \cdot a + \frac{q\cdot a^2}{2}\]
+The moment at B is created by the reaction of the simple beam and the uniformly distributed load between B and the hinge:<br/><br/>
+<img src="https://latex.codecogs.com/svg.latex? M_B = \frac{q\cdot(20-2\cdot a)}{2} \cdot a + \frac{q\cdot a^2}{2} "/>
 
-We solve to find $a$ when $M_A=M_B$ and find $a=2.9 \;m$.
+We solve to find a when <img src="https://latex.codecogs.com/svg.latex? M_A=M_B "/> and find <img src="https://latex.codecogs.com/svg.latex? a=2.9 \;m "/>.
 
 This optimisation is a good idea as it means we can keep the same dimensions for the longitudinal beams without it being oversized.
 
