@@ -14,8 +14,9 @@ As each of the two P/2 forces are acting in the same plane as the bars they acti
 
 The reaction forces are easily computed. The internal forces are computed using the similitude of triangles:
 
-\[N_1 = -\frac{P}{4} \cdot \frac{1}{3} \cdot \sqrt{3^2+5^2}=-\frac{50}{4} \cdot \frac{1}{3} \cdot \sqrt{3^2+5^2}=-24\:kN\]
-\[N_2 = \frac{P}{4} \cdot \frac{1}{3} \cdot 5=\frac{50}{4} \cdot \frac{1}{3} \cdot 5=21\:kN\]
+$N_1 = -\frac{P}{4} \cdot \frac{1}{3} \cdot \sqrt{3^2+5^2}=-\frac{50}{4} \cdot \frac{1}{3} \cdot \sqrt{3^2+5^2}=-24kN$
+
+$N_2 = \frac{P}{4} \cdot \frac{1}{3} \cdot 5=\frac{50}{4} \cdot \frac{1}{3} \cdot 5=21kN$
 
 ## Question 3
 
