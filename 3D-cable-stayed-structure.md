@@ -1,4 +1,4 @@
-\subsection*{1}
+## Question 1
 
 The structure is composed of 2 bars and 1 beam. There is one unknown per bar (axial force) and six per beam (axial force, two shear forces, torsional moment, two bending moments). There are 7 reaction forces. In total, the number of unknowns is: $2\cdot1+1\cdot6+7=15$.
 
@@ -6,7 +6,7 @@ We have three equations at our disposal at each hinge (sum of forces along each 
 
 The number of unknowns is equal to the number of equilibrium equations at our disposal. It is not a mechanism. The structure is therefore isostatic.
 
-\subsection*{2}
+## Question 2
 
 The structure is dislocated at the hinges and supports and the resulting reaction forces are represented. As the structure and loading are symmetrical, we know by intuition that $R_1$ and $R_2$ are null and that $R_3$ and $R_4$. Additionally, the forces in each of the two stays will be equal. Therefore $N=N'$.
 
@@ -42,7 +42,7 @@ The internal forces are computed using equilibrium:
     \centerline{\includegraphics[width=.9\paperwidth]{Figures_Solutions/W_3D cable-stayed..._Solutions_Fig.3.jpg}}
 \end{figure}
 
-\subsection*{3}
+## Question 3
 
 We search for $a$ such that $M_{y,max}^+(a) = -M_{y,max}^-(a)$. We formulate and develop the equation as follows.
 
