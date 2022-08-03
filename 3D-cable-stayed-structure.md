@@ -10,9 +10,7 @@ The number of unknowns is equal to the number of equilibrium equations at our di
 
 The structure is dislocated at the hinges and supports and the resulting reaction forces are represented. As the structure and loading are symmetrical, we know by intuition that $R_1$ and $R_2$ are null and that $R_3$ and $R_4$. Additionally, the forces in each of the two stays will be equal. Therefore $N=N'$.
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.9\paperwidth]{Figures_Solutions/W_3D cable-stayed..._Solutions_Fig.1.jpg}}
-\end{figure}
+![W_3D cable-stayed _Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/182660071-3e67d2ac-f1bf-4b57-988e-2abd7a1ee1bb.jpg)
 
 The equilibrium equations are formulated:
 
@@ -34,16 +32,11 @@ $R_3 = N_y= 2N_z = qL$
 
 $N_x = N_z\cdot\frac{L/2-a}{5}= \frac{qL}{2}\cdot\frac{L/2-a}{5}=\frac{qL}{10}\cdot(L/2-a)$
 
-
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.9\paperwidth]{Figures_Solutions/W_3D cable-stayed..._Solutions_Fig.2.jpg}}
-\end{figure}
+![W_3D cable-stayed _Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/182660091-b0963d2f-c408-487e-a686-c469ed1f796d.jpg)
 
 The internal forces are computed using equilibrium:
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=.9\paperwidth]{Figures_Solutions/W_3D cable-stayed..._Solutions_Fig.3.jpg}}
-\end{figure}
+![W_3D cable-stayed _Solutions_Fig 3](https://user-images.githubusercontent.com/92794615/182660100-ad548dbc-3b70-4f38-bd9f-08ca8716e762.jpg)
 
 ## Question 3
 
