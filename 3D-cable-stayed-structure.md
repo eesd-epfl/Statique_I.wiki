@@ -21,7 +21,7 @@ $\sum F_z = 0:\:\:\:\: N_z+N_z'-qL=2N_z-qL=0$
 
 Additionally, by using similitude of triangles $N_y$ and $N_x$ may be expressed as a function of $N_z$:
 
-\[N_x = N_z\cdot\frac{L/2-a}{5}\]
+$N_x = N_z\cdot\frac{L/2-a}{5}$
 \[N_y = N_z\cdot\frac{10}{5}=2N_z\]
 
 We obtain:
