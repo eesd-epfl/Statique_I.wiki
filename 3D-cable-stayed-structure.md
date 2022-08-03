@@ -55,4 +55,4 @@ $\frac{L^2}{8}-\frac{L^2}{4}+\frac{aL}{2}+\frac{a^2}{2}=0$
 
 $a^2+aL-L^2/4 =0$
 
-$a=\frac{-L\pm \sqrt{L^2 +4 \cdot L^2/4}}{2} = \frac{\sqrt{2}-1}{2} \approx 0.207L = 4.1 \:m$
+$a=\frac{-L\pm \sqrt{L^2 +4 \cdot L^2/4}}{2} = \frac{\sqrt{2}-1}{2} \approx 0.207L = 4.1 m$
