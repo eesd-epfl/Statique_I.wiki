@@ -25,6 +25,9 @@
 * [Longitudinal design](https://github.com/eesd-epfl/Statique_I/wiki/Longitudinal-design)
 * [Design of a cross-section](https://github.com/eesd-epfl/Statique_I/wiki/Design-of-a-cross-section)
 * [Optimisation of the geometry of a portal bridge](https://github.com/eesd-epfl/Statique_I/wiki/Optimisation-of-the-geometry-of-a-portal-bridge)
+* [3D truss bridge](https://github.com/eesd-epfl/Statique_I/wiki/3D-truss-bridge)
+* [3D cable-stayed structure](https://github.com/eesd-epfl/Statique_I/wiki/3D-cable-stayed-structure)
+
 ### Géotechnique
 * [Flat Foundation](https://github.com/eesd-epfl/Statique_I/wiki/Flat-Foundation)
 * [Dimensionnement d’une paroi rectangulaire et de sa foundation](https://github.com/eesd-epfl/Statique_I/wiki/Dimensionnement-d’une-paroi-rectangulaire-et-de-sa-foundation)
