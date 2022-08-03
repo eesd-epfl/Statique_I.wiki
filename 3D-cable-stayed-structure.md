@@ -16,7 +16,7 @@ The structure is dislocated at the hinges and supports and the resulting reactio
 
 The equilibrium equations are formulated:
 
-$\sum F_y = 0:    R_3 + R_4 - N_y - N_y'=2R_3-2N_y=0$
+$\sum F_y = 0:    R_3 + R_4 - N_y - N_y'=2R_3-2N_y=0$\\
 $\sum F_z = 0:    N_z+N_z'-qL=2N_z-qL=0$
 
 Additionally, by using similitude of triangles $N_y$ and $N_x$ may be expressed as a function of $N_z$:
