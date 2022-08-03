@@ -34,7 +34,7 @@ $N_x = N_z\cdot\frac{L/2-a}{5}= \frac{qL}{2}\cdot\frac{L/2-a}{5}=\frac{qL}{10}\c
 
 ![W_3D cable-stayed _Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/182660091-b0963d2f-c408-487e-a686-c469ed1f796d.jpg)
 
-The internal forces are computed using equilibrium:
+The internal forces are computed using equilibrium equations:
 
 ![W_3D cable-stayed _Solutions_Fig 3](https://user-images.githubusercontent.com/92794615/182660100-ad548dbc-3b70-4f38-bd9f-08ca8716e762.jpg)
 
