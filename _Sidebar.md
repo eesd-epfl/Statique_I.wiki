@@ -8,6 +8,7 @@
 * [Inverse problem](https://github.com/eesd-epfl/Statique_I/wiki/Inverse-problem)
 ### Statique II
 * [Isostatic, hyperstatic systems, and mechanisms](https://github.com/eesd-epfl/Statique_I/wiki/Isostatic,-hyperstatic-systems,-and-mechanisms)
+* [Truss structures](https://github.com/eesd-epfl/Statique_I/wiki/Truss-structures)
 ### Hydraulics
 * [Trappe séparant deux réservoirs](https://github.com/eesd-epfl/Statique_I/wiki/Trappe-séparant-deux-réservoirs)
 * [Tunnel immergé](https://github.com/eesd-epfl/Statique_I/wiki/Tunnel-immergé)
