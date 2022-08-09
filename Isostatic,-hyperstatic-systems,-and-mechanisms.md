@@ -38,7 +38,8 @@ Bars are drawn with a lighter line to distinguish them from the beams. When a ba
 
 ## System 5
 
-![E_Isostatic, hyperstatic…_Solutions_Fig 5](https://user-images.githubusercontent.com/92794615/183691879-ab633077-7328-492c-ab2c-55ff4dfba821.jpg
+![E_Isostatic, hyperstatic…_Solutions_Fig 5](https://user-images.githubusercontent.com/92794615/183693771-32d11904-d9b2-4056-9edb-52bd910e4629.jpg)
+
 
 * 3 unknowns
 * $3$ equations
@@ -63,7 +64,7 @@ Bars are drawn with a lighter line to distinguish them from the beams. When a ba
 
 ## System 8
 
-![E_Isostatic, hyperstatic…_Solutions_Fig 9](https://user-images.githubusercontent.com/92794615/183692090-df7da36d-7283-46fc-bfd9-c6a4caca74fb.jpg)
+![E_Isostatic, hyperstatic…_Solutions_Fig 8](https://user-images.githubusercontent.com/92794615/183694290-df0eaaab-70e9-40a0-bbe2-a50f5b6c714f.jpg)
 
 It is a mechanism. The placement of the bars do not prevent lateral displacement of the structure.
 
