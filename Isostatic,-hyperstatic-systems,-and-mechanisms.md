@@ -192,7 +192,7 @@ A mechanism is easily detectable.
 
 ## System 25
 
-![Uploading E_Isostatic, hyperstatic…_Solutions_Fig.25.jpg…]()
+![E_Isostatic, hyperstatic…_Solutions_Fig 25](https://user-images.githubusercontent.com/92794615/183694640-ecf15d3b-6776-4eed-bdf1-593c415ec719.jpg)
 
 * 6 unknowns
 * $6$ equations
