@@ -1,356 +1,244 @@
-\documentclass[../Solutions.tex]{subfiles}
-\graphicspath{{\subfix{Figures/}}}
-
-\begin{document}
-
-\subsection{Isostatic, hyperstatic systems, and mechanisms}
-
 The first step to determine if a structure is isostatic or hyperstatic is always to verify that the system is not a mechanism. If it is not the case, the structure should then be dislocated and the connection and reaction forces externalised. 
 
 Then, the number of unknowns can be counted (making sure that we count one unknown for both an action and a reaction in the case of connection forces). The number of equation can then be determined by counting 3 for beam elements and 1 for bars. 
 
 Bars are drawn with a lighter line to distinguish them from the beams. When a bar is connected to a hinged support, it can be reduced to a rolling support with its reaction in the direction of the bar.
 
-\subsection*{System 1}
+## System 1
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.5\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.1.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 1](https://user-images.githubusercontent.com/92794615/183691674-e424123a-6109-4a97-b618-93e171748116.jpg)
 
-\begin{itemize}
-    \item 7 unknowns
-    \item $3+3+1 = 7$ equations
-    \item The system is isostatic
+* 7 unknowns
+* $3+3+1 = 7$ equations
+* The system is isostatic
+
+## System 2
+
+![E_Isostatic, hyperstatic…_Solutions_Fig 2](https://user-images.githubusercontent.com/92794615/183691725-d7f4605e-4453-411f-92fd-1afb70b7dd60.jpg)
+
+* 8 unknowns
+* $3+3+3+1 = 10$ equations
+* The system is hyperstatic with degree $10-8=2$
+
+## System 3
+
+![E_Isostatic, hyperstatic…_Solutions_Fig 3](https://user-images.githubusercontent.com/92794615/183691792-b7472347-3440-4600-a92d-7b27d8b2afd1.jpg)
+
+* 4 unknowns
+* $3$ equations
+* The system is hyperstatic with degree $4-3=1$
+
+## System 4
+
+![E_Isostatic, hyperstatic…_Solutions_Fig 4](https://user-images.githubusercontent.com/92794615/183691835-4f5aaa1f-dd56-44bc-9941-a0e79f8afe46.jpg)
+
+* 11 unknowns
+* $3+3+3+1+1=11$ equations
+* The system is isostatic
+
+## System 5
+
+![E_Isostatic, hyperstatic…_Solutions_Fig 5](https://user-images.githubusercontent.com/92794615/183691879-ab633077-7328-492c-ab2c-55ff4dfba821.jpg
+
+* 3 unknowns
+* $3$ equations
+* The system is isostatic
+
+## System 6
+
+![E_Isostatic, hyperstatic…_Solutions_Fig 6](https://user-images.githubusercontent.com/92794615/183691953-eaa11329-ccdf-470f-980a-eb7ba41dc57a.jpg)
+
+* 7 unknowns
+* $3+3=6$ equations
+* The system is hyperstatic with degree $7-6 = 1$
+
+## System 7
+
+![E_Isostatic, hyperstatic…_Solutions_Fig 7](https://user-images.githubusercontent.com/92794615/183691995-819482e4-a7a9-4866-8975-f380bab7b881.jpg)
+
+* 6 unknowns
+* $3+3=6$ equations
+* The system is isostatic
 \end{itemize}
 
-\subsection*{System 2}
+## System 8
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.5\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.2.jpg}}
-\end{figure}
-
-\begin{itemize}
-    \item 8 unknowns
-    \item $3+3+3+1 = 10$ equations
-    \item The system is hyperstatic with degree $10-8=2$
-\end{itemize}
-
-\subsection*{System 3}
-
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.3.jpg}}
-\end{figure}
-
-\begin{itemize}
-    \item 4 unknowns
-    \item $3$ equations
-    \item The system is hyperstatic with degree $4-3=1$
-\end{itemize}
-
-\subsection*{System 4}
-
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.4.jpg}}
-\end{figure}
-
-\begin{itemize}
-    \item 11 unknowns
-    \item $3+3+3+1+1=11$ equations
-    \item The system is isostatic
-\end{itemize}
-
-\subsection*{System 5}
-
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.5.jpg}}
-\end{figure}
-
-\begin{itemize}
-    \item 3 unknowns
-    \item $3$ equations
-    \item The system is isostatic
-\end{itemize}
-
-\subsection*{System 6}
-
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.6.jpg}}
-\end{figure}
-
-\begin{itemize}
-    \item 7 unknowns
-    \item $6$ equations
-    \item The system is hyperstatic with degree $7-6 = 1$
-\end{itemize}
-
-\subsection*{System 7}
-
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.7.jpg}}
-\end{figure}
-
-\begin{itemize}
-    \item 6 unknowns
-    \item $3+3=6$ equations
-    \item The system is isostatic
-\end{itemize}
-
-\subsection*{System 8}
-
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.2\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.9.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 9](https://user-images.githubusercontent.com/92794615/183692090-df7da36d-7283-46fc-bfd9-c6a4caca74fb.jpg)
 
 It is a mechanism. The placement of the bars do not prevent lateral displacement of the structure.
 
-\subsection*{System 9}
+## System 9
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.10.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 10](https://user-images.githubusercontent.com/92794615/183692196-d668aa43-7fe0-47c0-ac83-954f7f37cc04.jpg)
 
-\begin{itemize}
-    \item 9 unknowns
-    \item $3+3+3=9$ equations
-    \item The system is isostatic
-\end{itemize}
+* 9 unknowns
+* $3+3+3=9$ equations
+* The system is isostatic
 
-\subsection*{System 10}
+## System 10
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.11.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 11](https://user-images.githubusercontent.com/92794615/183692243-51d1d032-f8ed-49f1-a726-f80d39761365.jpg)
 
-\begin{itemize}
-    \item 4 unknowns
-    \item $3$ equations
-    \item The system is hyperstatic with degree $4-3=1$
-\end{itemize}
+* 4 unknowns
+* $3$ equations
+* The system is hyperstatic with degree $4-3=1$
 
-\subsection*{System 11}
+## System 11
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.12.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 12](https://user-images.githubusercontent.com/92794615/183692351-88874336-9f56-4617-8c9e-ac95179619c6.jpg)
 
-\begin{itemize}
-    \item 9 unknowns
-    \item $3+3+3=9$ equations
-    \item The system is isostatic
-\end{itemize}
+* 9 unknowns
+* $3+3+3=9$ equations
+* The system is isostatic
 
-\subsection*{System 12}
+## System 12
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.13.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 13](https://user-images.githubusercontent.com/92794615/183692410-4cac0bc3-4507-4be5-ac3f-b41b34c76b87.jpg)
 
 The system is a mechanism.
 
-\subsection*{System 13}
+## System 13
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.14.jpg}}
-\end{figure}
+![Scan_vincens_090820220988_004](https://user-images.githubusercontent.com/92794615/183692633-d183bdf4-9d71-4f94-b5d3-8fca1b6bdea9.jpg)
 
-\begin{itemize}
-    \item 9 unknowns
-    \item $3+3+3=9$ equations
-    \item The system is isostatic
-\end{itemize}
+* 9 unknowns
+* $3+3+3=9$ equations
+* The system is isostatic
 
-\subsection*{System 14}
+## System 14
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.15.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 15](https://user-images.githubusercontent.com/92794615/183692704-c7f2d980-7c88-4b29-834b-3a52d7116089.jpg)
 
-\begin{itemize}
-    \item 12 unknowns
-    \item $3+3+3+3=12$ equations
-    \item The system is isostatic
-\end{itemize}
+* 12 unknowns
+* $3+3+3+3=12$ equations
+* The system is isostatic
 
-\subsection*{System 15}
+## System 15
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.16.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 16](https://user-images.githubusercontent.com/92794615/183692756-2a9402b1-d161-4e2c-b398-bdd8a9128f40.jpg)
 
-\begin{itemize}
-    \item 10 unknowns
-    \item $3+3+3=9$ equations
-    \item The system is hyperstatic with degree $10-9=1$
-\end{itemize}
+* 10 unknowns
+* $3+3+3=9$ equations
+* The system is hyperstatic with degree $10-9=1$
 
-\subsection*{System 16}
+## System 16
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.17.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 17](https://user-images.githubusercontent.com/92794615/183692806-a3256035-2154-4981-824d-0cf293666052.jpg)
 
 We first consider the truss beam on the right-hand side as a solid element. 
-\begin{itemize}
-    \item 6 unknowns
-    \item $3+3$ equations
-    \item The system is isostatic externally
-\end{itemize}
+* 6 unknowns
+* $3+3$ equations
+* The system is isostatic externally
 
 We check the internal isostaticity of the truss beam.
-\begin{itemize}
-    \item Number of bars: 9 (1 unknown per bar)
-    \item Numbers of hinges: 6 (2 equations per hinge)
-    \item $2\cdot6 -9= 3$. As we need 3 external forces for the equilibrium of the solid, the truss beam is internally isostatic.
-\end{itemize}
+* Number of bars: 9 (1 unknown per bar)
+* Numbers of hinges: 6 (2 equations per hinge)
+* $2\cdot6 -9= 3$. As we need 3 external forces for the equilibrium of the solid, the truss beam is internally isostatic.
 
-\subsection*{System 17}
+## System 17
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.18.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 18](https://user-images.githubusercontent.com/92794615/183692860-838acdb6-6871-4570-b421-41a55edb02c1.jpg)
 
-\begin{itemize}
-    \item 10 unknowns
-    \item $3+3+4(cable)=10$ equations
-    \item The system is isostatic
-\end{itemize}
+* 10 unknowns
+* $3+3+4(cable)=10$ equations
+* The system is isostatic
 
-\subsection*{System 18}
+## System 18
 
 The system is clearly isostatic
 
-\subsection*{System 20}
+## System 19
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.19.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 19](https://user-images.githubusercontent.com/92794615/183692924-81d3bfed-2cdc-4519-be58-f1f268b8eb64.jpg)
 
 The system may be simplified to a system of beams. A mechanism is easily detectable.
 
-\subsection*{System 21}
+## System 20
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.20.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 20](https://user-images.githubusercontent.com/92794615/183692972-03d9d713-8d8d-4586-89dc-7e44b8748b97.jpg)
 
 A mechanism is easily detectable.
 
-\subsection*{System 22}
+## System 21
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.21.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 21](https://user-images.githubusercontent.com/92794615/183693038-ab2fcc44-68c7-418d-a6c6-d7897349947f.jpg)
 
-\begin{itemize}
-    \item 21 unknowns
-    \item $3\cdot7=21$ equations
-    \item The system is isostatic
-\end{itemize}
+* 21 unknowns
+* $3\cdot7=21$ equations
+* The system is isostatic
 
-\subsection*{System 23}
+## System 22
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.22.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 22](https://user-images.githubusercontent.com/92794615/183693078-11b00bf4-bb45-46ee-9e5c-d7fb7ffc1d26.jpg)
 
 A mechanism is easily detectable.
 
-\subsection*{System 24}
+## System 23
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.23.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 23](https://user-images.githubusercontent.com/92794615/183693130-68f946ad-cf55-4e93-b972-6d636014bec6.jpg)
 
-\begin{itemize}
-    \item 3 unknowns
-    \item $3$ equations
-    \item The system is isostatic
-\end{itemize}
+* 3 unknowns
+* $3$ equations
+* The system is isostatic
 
-\subsection*{System 25}
+## System 24
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.24.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 24](https://user-images.githubusercontent.com/92794615/183693201-58e52421-82ae-43ef-a091-8ec5394e87a4.jpg)
 
-\begin{itemize}
-    \item 6 unknowns
-    \item $3+3=6$ equations
-    \item The system is isostatic
-\end{itemize}
+* 6 unknowns
+* $3+3=6$ equations
+* The system is isostatic
 
-\subsection*{System 26}
+## System 25
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.25.jpg}}
-\end{figure}
+![Uploading E_Isostatic, hyperstatic…_Solutions_Fig.25.jpg…]()
 
-\begin{itemize}
-    \item 6 unknowns
-    \item $6$ equations
-    \item The system is isostatic
-\end{itemize}
+* 6 unknowns
+* $6$ equations
+* The system is isostatic
 
-\subsection*{System 27}
+## System 26
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.26.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 26](https://user-images.githubusercontent.com/92794615/183693301-6aba56d4-d461-43c6-8c50-8a512a9978a9.jpg)
 
 A mechanism is easily detectable.
 
-\subsection*{System 28}
+## System 27
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.27.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 27](https://user-images.githubusercontent.com/92794615/183693332-7b26c941-bdc2-4b7d-8ad5-a09daf1b8125.jpg)
 
-\begin{itemize}
-    \item 6 unknowns
-    \item $3$ equations
-    \item The system is hyperstatic with degree $6-3=3$
-\end{itemize}
+* 6 unknowns
+* $3$ equations
+* The system is hyperstatic with degree $6-3=3$
 
-\subsection*{System 29}
+## System 28
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.28.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 28](https://user-images.githubusercontent.com/92794615/183693366-90d126d9-f81d-4397-b707-2165bed834e3.jpg)
 
-\begin{itemize}
-    \item 12 unknowns
-    \item $3+3+3+1=10$ equations
-    \item The system is hyperstatic with degree $12-10=2$
-\end{itemize}
+* 12 unknowns
+* $3+3+3+1=10$ equations
+* The system is hyperstatic with degree $12-10=2$
 
-\subsection*{System 30}
+## System 29
 
-\begin{figure}[H]
-    \centerline{\includegraphics[width=0.8\paperwidth]{Figures_Solutions/E_Isostatic, hyperstatic…_Solutions_Fig.29.jpg}}
-\end{figure}
+![E_Isostatic, hyperstatic…_Solutions_Fig 29](https://user-images.githubusercontent.com/92794615/183693407-37359cae-9cf2-4657-88b4-b79fbf521635.jpg)
 
-\begin{itemize}
-    \item 5 unknowns
-    \item $3$ equations
-    \item The system is hyperstatic with degree $5-3=2$
-\end{itemize}
+* 5 unknowns
+* $3$ equations
+* The system is hyperstatic with degree $5-3=2$
 
-\subsection*{System 31}
+## System 30
 
 The system is clearly isostatic externally. Internally:
 
-\begin{itemize}
-    \item Number of bars: 16 (1 unknown per bar)
-    \item Numbers of hinges: 8 (2 equations per hinge)
-    \item $2\cdot8 -16= 0$. As we need 3 external forces for the equilibrium of the solid, we miss 3 equations, the system is 3 times hyperstatic.
-\end{itemize}
+* Number of bars: 16 (1 unknown per bar)
+* Numbers of hinges: 8 (2 equations per hinge)
+* $2\cdot8 -16= 0$. As we need 3 external forces for the equilibrium of the solid, we miss 3 equations, the system is 3 times hyperstatic.
 
-\subsection*{System 32}
+## System 31
 
-The sytem is clearly three times hyperstatic internally and three times hyperstatic externally.
+The system is clearly three times hyperstatic internally and three times hyperstatic externally.
 
-\subsection*{System 33}
+## System 32
 
-The sytem is clearly two times hyperstatic.
-
-\end{document}
+The system is clearly two times hyperstatic.
